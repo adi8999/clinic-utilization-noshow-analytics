@@ -1,0 +1,9 @@
+hypothesis_test,feature,n,chi2,dof,p_value,p_value_display,cramers_v,effect_size_tier,min_group_noshow_pct,max_group_noshow_pct,spread_pp
+Lead-Time Bucket vs. No-Show (all historical),lead_time_bucket,53014,1249.73,4,2.6421334343677886e-269,< 1e-16,0.1535,Moderate,3.91,21.76,17.85
+Booking Channel vs. No-Show (known channel),booking_channel,50374,821.55,4,1.6509098383197983e-176,< 1e-16,0.1277,Moderate,0.97,19.95,18.98
+Insurance Type vs. No-Show,insurance_type,53014,550.5,3,5.427335404107466e-119,< 1e-16,0.1019,Moderate,10.82,22.35,11.53
+"SMS Reminder (Sent vs. Not Sent, lead >= 1d)",sms_reminder_status,43568,269.51,1,1.447839205779688e-60,< 1e-16,0.0787,Small,17.17,23.72,6.55
+Prior No-Show Cohort (point-in-time) vs. No-Show,prior_noshow_cohort,53014,287.29,4,5.9680237849711956e-61,< 1e-16,0.0736,Small,14.2,23.35,9.15
+Slot Window (Mon AM / Fri PM / Other) vs. No-Show,slot_window,53014,254.19,2,6.365840722027195e-56,< 1e-16,0.0692,Small,15.92,23.33,7.41
+Specialty vs. No-Show,specialty,53014,191.14,5,2.223631065551293e-39,< 1e-16,0.06,Small,11.69,21.4,9.71
+New vs. Returning Patient vs. No-Show,is_new_patient,53014,41.79,1,1.0139030150733476e-10,1.014e-10,0.0281,Negligible,16.84,20.47,3.63

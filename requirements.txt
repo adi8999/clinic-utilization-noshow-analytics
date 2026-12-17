@@ -1,0 +1,18 @@
+# Clinic Utilization, No-Show & Revenue Leakage Analytics
+# Install: python -m pip install -r requirements.txt
+# Tested on Python 3.15 (pandas 3.0, numpy 2.5)
+
+# Phase 1 - data generation
+pandas>=2.2
+numpy>=1.26
+faker>=24.0
+
+# Phase 4 - statistics & risk model
+scipy>=1.13
+scikit-learn>=1.5
+
+# Notebook / EDA
+matplotlib>=3.8
+seaborn>=0.13
+jupyterlab>=4.2
+ipykernel>=6.29

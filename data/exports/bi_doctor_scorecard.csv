@@ -1,0 +1,27 @@
+doctor_id,doctor_name,clinic_id,clinic_name,specialty,consult_fee,daily_slot_capacity,working_days,total_scheduled,completed_visits,no_show_visits,same_day_cancels,available_slot_capacity,provider_utilization_pct,no_show_rate_pct,slot_revenue_leakage,unbilled_visit_leakage,gross_revenue_leakage
+D009,Dr. Jeffrey Lawrence,C01,Downtown Medical Center,Cardiology,290,8,Tue|Thu,1028,805,101,37,1160,69.4,9.82,40020.0,2900.0,42920.0
+D017,Dr. Amanda Dudley,C02,Lakeside Family Clinic,Cardiology,315,8,Mon|Wed,1052,800,130,37,1168,68.49,12.36,52605.0,5985.0,58590.0
+D010,Dr. Lisa Smith,C01,Downtown Medical Center,Cardiology,335,8,Tue|Thu,1043,791,126,30,1160,68.19,12.08,52260.0,5025.0,57285.0
+D023,Dr. Christopher Hall,C03,Westgate Specialty Center,Cardiology,310,8,Mon|Thu,1027,742,128,38,1136,65.32,12.46,51460.0,4340.0,55800.0
+D004,Dr. Patricia Miller,C01,Downtown Medical Center,Dermatology,230,12,Mon|Thu,1509,1005,309,58,1692,59.4,20.48,84410.0,2990.0,87400.0
+D026,Dr. Mitchell Clark,C04,Riverside Community Health,Dermatology,205,12,Tue|Wed,1574,1069,331,36,1800,59.39,21.03,75235.0,3280.0,78515.0
+D014,Dr. Christopher Davis,C02,Lakeside Family Clinic,Dermatology,190,12,Wed|Fri,1504,1015,312,55,1752,57.93,20.74,69730.0,2090.0,71820.0
+D020,Dr. Michelle Ray,C03,Westgate Specialty Center,Dermatology,230,12,Wed|Fri,1493,949,349,50,1740,54.54,23.38,91770.0,3680.0,95450.0
+D018,Dr. Nicholas Arnold,C03,Westgate Specialty Center,General Practice,110,14,Mon|Tue|Wed|Thu,3681,2838,567,113,4074,69.66,15.4,74800.0,4950.0,79750.0
+D012,Dr. Matthew Moore,C02,Lakeside Family Clinic,General Practice,120,14,Mon|Tue|Wed|Fri,3744,2839,643,103,4130,68.74,17.17,89520.0,5760.0,95280.0
+D001,Dr. Danielle Johnson,C01,Downtown Medical Center,General Practice,150,14,Mon|Wed|Thu|Fri,3586,2743,590,120,4004,68.51,16.45,106500.0,8100.0,114600.0
+D011,Dr. Linda Wolfe,C02,Lakeside Family Clinic,General Practice,140,14,Mon|Tue|Wed|Fri,3686,2781,652,126,4074,68.26,17.69,108920.0,7000.0,115920.0
+D002,Dr. Joshua Walker,C01,Downtown Medical Center,General Practice,125,14,Tue|Wed|Thu|Fri,3609,2740,594,131,4060,67.49,16.46,90625.0,7500.0,98125.0
+D024,Dr. Craig Ramirez,C04,Riverside Community Health,General Practice,115,14,Mon|Tue|Thu|Fri,3593,2700,655,112,4004,67.43,18.23,88205.0,4370.0,92575.0
+D006,Dr. Jeffery Wagner,C01,Downtown Medical Center,Obstetrics & Gynecology,210,10,Wed|Thu,1253,899,216,49,1450,62.0,17.24,55650.0,2730.0,58380.0
+D005,Dr. Robert Johnson,C01,Downtown Medical Center,Obstetrics & Gynecology,260,10,Tue|Thu,1273,882,218,49,1460,60.41,17.12,69420.0,3120.0,72540.0
+D021,Dr. Janet Williams,C03,Westgate Specialty Center,Obstetrics & Gynecology,245,10,Mon|Tue,1247,846,259,43,1460,57.95,20.77,73990.0,4165.0,78155.0
+D015,Dr. Melanie Munoz,C02,Lakeside Family Clinic,Obstetrics & Gynecology,235,10,Mon|Fri,1216,779,290,42,1420,54.86,23.85,78020.0,2820.0,80840.0
+D022,Dr. Jeremy Roberts,C03,Westgate Specialty Center,Orthopedics,270,10,Mon|Thu,1248,932,207,33,1410,66.1,16.59,64800.0,2160.0,66960.0
+D007,Dr. Anthony Gonzalez,C01,Downtown Medical Center,Orthopedics,280,10,Tue|Wed,1292,941,207,44,1500,62.73,16.02,70280.0,7000.0,77280.0
+D016,Dr. Lindsay Blair,C02,Lakeside Family Clinic,Orthopedics,275,10,Mon|Wed,1270,907,212,64,1460,62.12,16.69,75900.0,6050.0,81950.0
+D008,Dr. Debra Gardner,C01,Downtown Medical Center,Orthopedics,260,10,Mon|Fri,1221,873,215,41,1410,61.91,17.61,66560.0,3380.0,69940.0
+D013,Dr. Susan Rogers,C02,Lakeside Family Clinic,Pediatrics,150,14,Mon|Wed|Thu,2732,2127,421,85,3024,70.34,15.41,75900.0,5250.0,81150.0
+D019,Dr. Maria Montgomery,C03,Westgate Specialty Center,Pediatrics,150,14,Tue|Wed|Fri,2794,2164,442,82,3122,69.31,15.82,78600.0,5250.0,83850.0
+D003,Dr. Jill Rhodes,C01,Downtown Medical Center,Pediatrics,130,14,Mon|Thu|Fri,2644,1986,461,86,2954,67.23,17.44,71110.0,4680.0,75790.0
+D025,Dr. Cynthia Diaz,C04,Riverside Community Health,Pediatrics,160,14,Tue|Thu|Fri,2695,2025,476,77,3024,66.96,17.66,88480.0,5440.0,93920.0

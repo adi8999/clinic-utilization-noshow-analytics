@@ -1,0 +1,13 @@
+2026-12-17 18:06:51,155 | WARNING | CLINIC_HASH_SALT not set - using development salt.
+2026-12-17 18:06:51,162 | INFO | Extracted clinics               4 rows
+2026-12-17 18:06:51,163 | INFO | Extracted doctors              26 rows
+2026-12-17 18:06:51,182 | INFO | Extracted patients         16,080 rows
+2026-12-17 18:06:51,274 | INFO | Extracted appointments     55,813 rows
+2026-12-17 18:06:51,323 | INFO | Extracted billing          42,270 rows
+2026-12-17 18:06:51,324 | INFO | Transforming dimensions
+2026-12-17 18:06:51,518 | INFO | Transforming appointments
+2026-12-17 18:06:53,336 | INFO | Transforming billing
+2026-12-17 18:06:53,923 | INFO | Building star schema
+2026-12-17 18:06:57,036 | INFO | Loading SQLite
+2026-12-17 18:06:59,871 | INFO | Loaded clinic_ops.db (integrity=ok, FK violations=0)
+2026-12-17 18:07:00,533 | INFO | Quarantined 619 records -> quarantine_records.csv

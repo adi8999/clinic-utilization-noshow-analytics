@@ -1,0 +1,379 @@
+year_month,clinic_id,clinic_name,specialty,total_scheduled,completed_visits,no_show_visits,same_day_cancels,advance_cancels,available_slot_capacity,provider_capacity_cost,no_show_rate_pct,provider_utilization_pct,slot_revenue_leakage,unbilled_visit_leakage,gross_revenue_leakage
+2025-06,C01,Downtown Medical Center,Cardiology,101,75,11,3,12,112,32257.68,10.89,66.96,4240.0,0.0,4240.0
+2025-06,C01,Downtown Medical Center,Dermatology,86,57,23,1,5,96,12204.48,26.74,59.38,5520.0,0.0,5520.0
+2025-06,C01,Downtown Medical Center,General Practice,381,296,63,9,13,434,29800.68,16.54,68.2,9975.0,1050.0,11025.0
+2025-06,C01,Downtown Medical Center,Obstetrics & Gynecology,118,77,27,8,6,140,25572.4,22.88,55.0,8300.0,0.0,8300.0
+2025-06,C01,Downtown Medical Center,Orthopedics,153,109,30,5,9,170,36276.6,19.61,64.12,9460.0,540.0,10000.0
+2025-06,C01,Downtown Medical Center,Pediatrics,149,111,25,7,6,168,12689.04,16.78,66.07,4160.0,130.0,4290.0
+2025-06,C02,Lakeside Family Clinic,Cardiology,66,50,10,3,3,72,17280.0,15.15,69.44,4095.0,315.0,4410.0
+2025-06,C02,Lakeside Family Clinic,Dermatology,53,36,14,1,2,60,7773.6,26.42,60.0,2850.0,0.0,2850.0
+2025-06,C02,Lakeside Family Clinic,General Practice,377,279,64,16,18,420,27185.76,16.98,66.43,10520.0,1020.0,11540.0
+2025-06,C02,Lakeside Family Clinic,Obstetrics & Gynecology,81,52,17,4,8,90,13412.7,20.99,57.78,4935.0,235.0,5170.0
+2025-06,C02,Lakeside Family Clinic,Orthopedics,80,54,15,5,6,90,16154.1,18.75,60.0,5500.0,0.0,5500.0
+2025-06,C02,Lakeside Family Clinic,Pediatrics,149,108,26,7,8,168,11872.56,17.45,64.29,4950.0,0.0,4950.0
+2025-06,C03,Westgate Specialty Center,Cardiology,60,36,10,4,10,64,19384.96,16.67,56.25,4340.0,0.0,4340.0
+2025-06,C03,Westgate Specialty Center,Dermatology,81,47,21,5,8,96,13300.8,25.93,48.96,5980.0,230.0,6210.0
+2025-06,C03,Westgate Specialty Center,General Practice,188,149,26,6,7,210,14282.1,13.83,70.95,3520.0,330.0,3850.0
+2025-06,C03,Westgate Specialty Center,Obstetrics & Gynecology,77,55,14,3,5,90,14724.0,18.18,61.11,4165.0,245.0,4410.0
+2025-06,C03,Westgate Specialty Center,Orthopedics,74,62,8,0,4,80,15716.0,10.81,77.5,2160.0,0.0,2160.0
+2025-06,C03,Westgate Specialty Center,Pediatrics,149,122,21,2,4,168,13072.08,14.09,72.62,3450.0,750.0,4200.0
+2025-06,C04,Riverside Community Health,Dermatology,83,59,17,0,7,96,11435.52,20.48,61.46,3485.0,0.0,3485.0
+2025-06,C04,Riverside Community Health,General Practice,206,153,41,8,4,224,10933.44,19.9,68.3,5635.0,230.0,5865.0
+2025-06,C04,Riverside Community Health,Pediatrics,136,94,28,3,11,154,8314.46,20.59,61.04,4960.0,480.0,5440.0
+2025-07,C01,Downtown Medical Center,Cardiology,118,90,11,6,11,144,41455.36,9.32,62.5,5425.0,290.0,5715.0
+2025-07,C01,Downtown Medical Center,Dermatology,91,56,22,3,10,108,13730.04,24.18,51.85,5750.0,0.0,5750.0
+2025-07,C01,Downtown Medical Center,General Practice,401,293,76,15,17,490,33752.04,18.95,59.8,12450.0,550.0,13000.0
+2025-07,C01,Downtown Medical Center,Obstetrics & Gynecology,128,83,34,3,8,160,28886.4,26.56,51.88,9020.0,0.0,9020.0
+2025-07,C01,Downtown Medical Center,Orthopedics,138,95,27,5,11,170,35626.0,19.57,55.88,8680.0,280.0,8960.0
+2025-07,C01,Downtown Medical Center,Pediatrics,138,101,31,4,2,168,12689.04,22.46,60.12,4550.0,130.0,4680.0
+2025-07,C02,Lakeside Family Clinic,Cardiology,59,41,12,2,4,72,17280.0,20.34,56.94,4410.0,945.0,5355.0
+2025-07,C02,Lakeside Family Clinic,Dermatology,83,65,15,0,3,96,12437.76,18.07,67.71,2850.0,190.0,3040.0
+2025-07,C02,Lakeside Family Clinic,General Practice,418,314,78,14,12,476,30425.92,18.66,65.97,11820.0,800.0,12620.0
+2025-07,C02,Lakeside Family Clinic,Obstetrics & Gynecology,60,39,14,2,5,70,10432.1,23.33,55.71,3760.0,235.0,3995.0
+2025-07,C02,Lakeside Family Clinic,Orthopedics,75,50,15,3,7,90,16154.1,20.0,55.56,4950.0,550.0,5500.0
+2025-07,C02,Lakeside Family Clinic,Pediatrics,128,103,15,4,6,154,10883.18,11.72,66.88,2850.0,300.0,3150.0
+2025-07,C03,Westgate Specialty Center,Cardiology,64,47,8,2,7,72,21808.08,12.5,65.28,3100.0,310.0,3410.0
+2025-07,C03,Westgate Specialty Center,Dermatology,82,54,16,4,8,96,13300.8,19.51,56.25,4600.0,0.0,4600.0
+2025-07,C03,Westgate Specialty Center,General Practice,194,149,35,4,6,224,15234.24,18.04,66.52,4290.0,220.0,4510.0
+2025-07,C03,Westgate Specialty Center,Obstetrics & Gynecology,72,40,24,3,5,90,14724.0,33.33,44.44,6615.0,490.0,7105.0
+2025-07,C03,Westgate Specialty Center,Orthopedics,55,46,5,2,2,70,13751.5,9.09,65.71,1890.0,0.0,1890.0
+2025-07,C03,Westgate Specialty Center,Pediatrics,117,80,28,4,5,140,10893.4,23.93,57.14,4800.0,150.0,4950.0
+2025-07,C04,Riverside Community Health,Dermatology,99,61,27,3,8,120,14294.4,27.27,50.83,6150.0,205.0,6355.0
+2025-07,C04,Riverside Community Health,General Practice,160,116,33,1,10,182,8883.42,20.63,63.74,3910.0,230.0,4140.0
+2025-07,C04,Riverside Community Health,Pediatrics,136,106,28,2,0,168,9070.32,20.59,63.1,4800.0,480.0,5280.0
+2025-08,C01,Downtown Medical Center,Cardiology,122,94,15,4,9,128,36865.92,12.3,73.44,6050.0,335.0,6385.0
+2025-08,C01,Downtown Medical Center,Dermatology,88,63,17,2,6,96,12204.48,19.32,65.63,4370.0,690.0,5060.0
+2025-08,C01,Downtown Medical Center,General Practice,433,325,73,12,23,476,32739.28,16.86,68.28,11575.0,1125.0,12700.0
+2025-08,C01,Downtown Medical Center,Obstetrics & Gynecology,147,94,31,10,12,160,29225.6,21.09,58.75,9610.0,420.0,10030.0
+2025-08,C01,Downtown Medical Center,Orthopedics,119,80,24,7,8,130,27779.2,20.17,61.54,8360.0,0.0,8360.0
+2025-08,C01,Downtown Medical Center,Pediatrics,168,121,32,9,6,182,13746.46,19.05,66.48,5330.0,780.0,6110.0
+2025-08,C02,Lakeside Family Clinic,Cardiology,60,45,10,4,1,64,15360.0,16.67,70.31,4410.0,0.0,4410.0
+2025-08,C02,Lakeside Family Clinic,Dermatology,94,66,21,2,5,108,13992.48,22.34,61.11,4370.0,0.0,4370.0
+2025-08,C02,Lakeside Family Clinic,General Practice,439,334,80,9,16,476,30425.92,18.22,70.17,11600.0,740.0,12340.0
+2025-08,C02,Lakeside Family Clinic,Obstetrics & Gynecology,72,44,16,5,7,80,11922.4,22.22,55.0,4935.0,0.0,4935.0
+2025-08,C02,Lakeside Family Clinic,Orthopedics,52,40,8,2,2,60,10769.4,15.38,66.67,2750.0,0.0,2750.0
+2025-08,C02,Lakeside Family Clinic,Pediatrics,115,87,20,5,3,126,8904.42,17.39,69.05,3750.0,150.0,3900.0
+2025-08,C03,Westgate Specialty Center,Cardiology,59,44,7,2,6,64,19384.96,11.86,68.75,2790.0,310.0,3100.0
+2025-08,C03,Westgate Specialty Center,Dermatology,94,56,28,3,7,108,14963.4,29.79,51.85,7130.0,230.0,7360.0
+2025-08,C03,Westgate Specialty Center,General Practice,212,164,32,5,11,224,15234.24,15.09,73.21,4070.0,220.0,4290.0
+2025-08,C03,Westgate Specialty Center,Obstetrics & Gynecology,68,48,15,2,3,80,13088.0,22.06,60.0,4165.0,245.0,4410.0
+2025-08,C03,Westgate Specialty Center,Orthopedics,76,52,14,3,7,80,15716.0,18.42,65.0,4590.0,0.0,4590.0
+2025-08,C03,Westgate Specialty Center,Pediatrics,164,125,33,3,3,182,14161.42,20.12,68.68,5400.0,150.0,5550.0
+2025-08,C04,Riverside Community Health,Dermatology,84,54,19,4,7,96,11435.52,22.62,56.25,4715.0,0.0,4715.0
+2025-08,C04,Riverside Community Health,General Practice,224,165,48,4,7,238,11616.78,21.43,69.33,5980.0,575.0,6555.0
+2025-08,C04,Riverside Community Health,Pediatrics,145,104,29,7,5,154,8314.46,20.0,67.53,5760.0,320.0,6080.0
+2025-09,C01,Downtown Medical Center,Cardiology,125,87,20,9,9,144,41474.16,16.0,60.42,9130.0,0.0,9130.0
+2025-09,C01,Downtown Medical Center,Dermatology,91,65,12,5,9,96,12204.48,13.19,67.71,3910.0,690.0,4600.0
+2025-09,C01,Downtown Medical Center,General Practice,402,311,62,16,13,462,31826.2,15.42,67.32,10625.0,700.0,11325.0
+2025-09,C01,Downtown Medical Center,Obstetrics & Gynecology,125,88,19,3,15,150,27144.6,15.2,58.67,5170.0,0.0,5170.0
+2025-09,C01,Downtown Medical Center,Orthopedics,153,113,25,3,12,170,35951.3,16.34,66.47,7540.0,280.0,7820.0
+2025-09,C01,Downtown Medical Center,Pediatrics,152,114,24,3,11,168,12689.04,15.79,67.86,3510.0,0.0,3510.0
+2025-09,C02,Lakeside Family Clinic,Cardiology,60,44,10,1,5,64,15360.0,16.67,68.75,3465.0,0.0,3465.0
+2025-09,C02,Lakeside Family Clinic,Dermatology,82,56,15,1,10,96,12437.76,18.29,58.33,3040.0,190.0,3230.0
+2025-09,C02,Lakeside Family Clinic,General Practice,405,317,63,15,10,462,29615.88,15.56,68.61,10260.0,520.0,10780.0
+2025-09,C02,Lakeside Family Clinic,Obstetrics & Gynecology,65,42,20,1,2,80,11922.4,30.77,52.5,4935.0,0.0,4935.0
+2025-09,C02,Lakeside Family Clinic,Orthopedics,68,52,8,3,5,80,14359.2,11.76,65.0,3025.0,275.0,3300.0
+2025-09,C02,Lakeside Family Clinic,Pediatrics,147,116,25,3,3,168,11872.56,17.01,69.05,4200.0,450.0,4650.0
+2025-09,C03,Westgate Specialty Center,Cardiology,52,38,3,3,8,64,19384.96,5.77,59.38,1860.0,0.0,1860.0
+2025-09,C03,Westgate Specialty Center,Dermatology,60,32,14,3,11,72,9975.6,23.33,44.44,3910.0,0.0,3910.0
+2025-09,C03,Westgate Specialty Center,General Practice,218,162,36,6,14,238,16186.38,16.51,68.07,4620.0,0.0,4620.0
+2025-09,C03,Westgate Specialty Center,Obstetrics & Gynecology,60,39,14,1,6,70,11452.0,23.33,55.71,3675.0,0.0,3675.0
+2025-09,C03,Westgate Specialty Center,Orthopedics,69,53,12,1,3,80,15716.0,17.39,66.25,3510.0,540.0,4050.0
+2025-09,C03,Westgate Specialty Center,Pediatrics,165,132,25,4,4,182,14161.42,15.15,72.53,4350.0,750.0,5100.0
+2025-09,C04,Riverside Community Health,Dermatology,76,51,16,1,8,84,10006.08,21.05,60.71,3485.0,0.0,3485.0
+2025-09,C04,Riverside Community Health,General Practice,215,156,36,10,13,238,11616.78,16.74,65.55,5290.0,230.0,5520.0
+2025-09,C04,Riverside Community Health,Pediatrics,162,123,30,3,6,182,9826.18,18.52,67.58,5280.0,320.0,5600.0
+2025-10,C01,Downtown Medical Center,Cardiology,129,95,19,3,12,144,41474.16,14.73,65.97,6920.0,625.0,7545.0
+2025-10,C01,Downtown Medical Center,Dermatology,93,65,16,6,6,108,13730.04,17.2,60.19,5060.0,460.0,5520.0
+2025-10,C01,Downtown Medical Center,General Practice,476,367,71,20,18,532,36590.96,14.92,68.98,12650.0,550.0,13200.0
+2025-10,C01,Downtown Medical Center,Obstetrics & Gynecology,139,101,25,5,8,160,29564.8,17.99,63.13,6800.0,470.0,7270.0
+2025-10,C01,Downtown Medical Center,Orthopedics,151,110,25,8,8,180,38238.3,16.56,61.11,8840.0,780.0,9620.0
+2025-10,C01,Downtown Medical Center,Pediatrics,175,137,24,4,10,196,14803.88,13.71,69.9,3640.0,260.0,3900.0
+2025-10,C02,Lakeside Family Clinic,Cardiology,66,49,10,1,6,72,17280.0,15.15,68.06,3465.0,315.0,3780.0
+2025-10,C02,Lakeside Family Clinic,Dermatology,106,69,22,5,10,120,15547.2,20.75,57.5,5130.0,190.0,5320.0
+2025-10,C02,Lakeside Family Clinic,General Practice,424,329,73,11,11,462,29785.56,17.22,71.21,11100.0,140.0,11240.0
+2025-10,C02,Lakeside Family Clinic,Obstetrics & Gynecology,73,44,18,5,6,90,13412.7,24.66,48.89,5405.0,235.0,5640.0
+2025-10,C02,Lakeside Family Clinic,Orthopedics,81,60,9,5,7,90,16154.1,11.11,66.67,3850.0,825.0,4675.0
+2025-10,C02,Lakeside Family Clinic,Pediatrics,188,146,28,7,7,196,13851.32,14.89,74.49,5250.0,750.0,6000.0
+2025-10,C03,Westgate Specialty Center,Cardiology,66,49,5,3,9,72,21808.08,7.58,68.06,2480.0,0.0,2480.0
+2025-10,C03,Westgate Specialty Center,Dermatology,105,66,25,2,12,120,16626.0,23.81,55.0,6210.0,230.0,6440.0
+2025-10,C03,Westgate Specialty Center,General Practice,235,184,35,8,8,252,17138.52,14.89,73.02,4730.0,440.0,5170.0
+2025-10,C03,Westgate Specialty Center,Obstetrics & Gynecology,52,30,18,1,3,60,9816.0,34.62,50.0,4655.0,0.0,4655.0
+2025-10,C03,Westgate Specialty Center,Orthopedics,83,65,12,3,3,90,17680.5,14.46,72.22,4050.0,270.0,4320.0
+2025-10,C03,Westgate Specialty Center,Pediatrics,180,133,31,10,6,196,15250.76,17.22,67.86,6150.0,0.0,6150.0
+2025-10,C04,Riverside Community Health,Dermatology,95,66,20,0,9,108,12864.96,21.05,61.11,4100.0,410.0,4510.0
+2025-10,C04,Riverside Community Health,General Practice,175,124,42,7,2,196,9566.76,24.0,63.27,5635.0,0.0,5635.0
+2025-10,C04,Riverside Community Health,Pediatrics,182,140,29,5,8,196,10582.04,15.93,71.43,5440.0,640.0,6080.0
+2025-11,C01,Downtown Medical Center,Cardiology,85,64,12,2,7,96,27630.64,14.12,66.67,4330.0,335.0,4665.0
+2025-11,C01,Downtown Medical Center,Dermatology,74,57,10,1,6,84,10678.92,13.51,67.86,2530.0,0.0,2530.0
+2025-11,C01,Downtown Medical Center,General Practice,371,291,55,10,15,392,26961.76,14.82,74.23,8775.0,525.0,9300.0
+2025-11,C01,Downtown Medical Center,Obstetrics & Gynecology,126,89,20,2,15,140,25572.4,15.87,63.57,5170.0,420.0,5590.0
+2025-11,C01,Downtown Medical Center,Orthopedics,129,90,22,4,13,150,31702.6,17.05,60.0,7060.0,280.0,7340.0
+2025-11,C01,Downtown Medical Center,Pediatrics,126,103,17,2,4,140,10574.2,13.49,73.57,2470.0,130.0,2600.0
+2025-11,C02,Lakeside Family Clinic,Cardiology,60,40,9,4,7,64,15360.0,15.0,62.5,4095.0,0.0,4095.0
+2025-11,C02,Lakeside Family Clinic,Dermatology,71,49,16,4,2,84,10883.04,22.54,58.33,3800.0,0.0,3800.0
+2025-11,C02,Lakeside Family Clinic,General Practice,399,301,70,11,17,420,26846.4,17.54,71.67,10420.0,540.0,10960.0
+2025-11,C02,Lakeside Family Clinic,Obstetrics & Gynecology,62,43,6,2,11,70,10432.1,9.68,61.43,1880.0,235.0,2115.0
+2025-11,C02,Lakeside Family Clinic,Orthopedics,73,52,11,4,6,80,14359.2,15.07,65.0,4125.0,550.0,4675.0
+2025-11,C02,Lakeside Family Clinic,Pediatrics,146,108,27,7,4,154,10883.18,18.49,70.13,5100.0,450.0,5550.0
+2025-11,C03,Westgate Specialty Center,Cardiology,52,40,4,4,4,56,16961.84,7.69,71.43,2480.0,0.0,2480.0
+2025-11,C03,Westgate Specialty Center,Dermatology,75,52,16,2,5,84,11638.2,21.33,61.9,4140.0,460.0,4600.0
+2025-11,C03,Westgate Specialty Center,General Practice,188,143,29,4,12,210,14282.1,15.43,68.1,3630.0,660.0,4290.0
+2025-11,C03,Westgate Specialty Center,Obstetrics & Gynecology,68,49,14,1,4,80,13088.0,20.59,61.25,3675.0,490.0,4165.0
+2025-11,C03,Westgate Specialty Center,Orthopedics,64,50,11,0,3,70,13751.5,17.19,71.43,2970.0,0.0,2970.0
+2025-11,C03,Westgate Specialty Center,Pediatrics,141,113,20,5,3,154,11982.74,14.18,73.38,3750.0,150.0,3900.0
+2025-11,C04,Riverside Community Health,Dermatology,87,59,19,3,6,96,11435.52,21.84,61.46,4510.0,0.0,4510.0
+2025-11,C04,Riverside Community Health,General Practice,183,137,38,3,5,196,9566.76,20.77,69.9,4715.0,345.0,5060.0
+2025-11,C04,Riverside Community Health,Pediatrics,125,96,20,2,7,140,7558.6,16.0,68.57,3520.0,160.0,3680.0
+2025-12,C01,Downtown Medical Center,Cardiology,107,80,13,4,10,128,36865.92,12.15,62.5,5335.0,1205.0,6540.0
+2025-12,C01,Downtown Medical Center,Dermatology,80,47,18,2,13,96,12204.48,22.5,48.96,4600.0,0.0,4600.0
+2025-12,C01,Downtown Medical Center,General Practice,408,301,74,15,18,476,32739.28,18.14,63.24,12175.0,1075.0,13250.0
+2025-12,C01,Downtown Medical Center,Obstetrics & Gynecology,138,98,28,4,8,160,29225.6,20.29,61.25,7520.0,470.0,7990.0
+2025-12,C01,Downtown Medical Center,Orthopedics,161,115,28,2,16,190,40200.0,17.39,60.53,8000.0,0.0,8000.0
+2025-12,C01,Downtown Medical Center,Pediatrics,145,102,31,7,5,168,12689.04,21.38,60.71,4940.0,0.0,4940.0
+2025-12,C02,Lakeside Family Clinic,Cardiology,66,55,5,2,4,80,19200.0,7.58,68.75,2205.0,1260.0,3465.0
+2025-12,C02,Lakeside Family Clinic,Dermatology,90,58,24,2,6,108,13992.48,26.67,53.7,4940.0,190.0,5130.0
+2025-12,C02,Lakeside Family Clinic,General Practice,468,343,92,16,17,532,34005.44,19.66,64.47,14000.0,1260.0,15260.0
+2025-12,C02,Lakeside Family Clinic,Obstetrics & Gynecology,70,50,15,1,4,90,13412.7,21.43,55.56,3760.0,0.0,3760.0
+2025-12,C02,Lakeside Family Clinic,Orthopedics,77,55,16,2,4,100,17949.0,20.78,55.0,4950.0,275.0,5225.0
+2025-12,C02,Lakeside Family Clinic,Pediatrics,122,100,17,2,3,140,9893.8,13.93,71.43,2850.0,150.0,3000.0
+2025-12,C03,Westgate Specialty Center,Cardiology,41,25,8,4,4,48,14538.72,19.51,52.08,3720.0,310.0,4030.0
+2025-12,C03,Westgate Specialty Center,Dermatology,86,52,23,3,8,108,14963.4,26.74,48.15,5980.0,0.0,5980.0
+2025-12,C03,Westgate Specialty Center,General Practice,215,166,33,5,11,252,17138.52,15.35,65.87,4180.0,550.0,4730.0
+2025-12,C03,Westgate Specialty Center,Obstetrics & Gynecology,85,51,22,3,9,100,16360.0,25.88,51.0,6125.0,245.0,6370.0
+2025-12,C03,Westgate Specialty Center,Orthopedics,68,56,8,0,4,80,15716.0,11.76,70.0,2160.0,0.0,2160.0
+2025-12,C03,Westgate Specialty Center,Pediatrics,165,127,30,2,6,196,15250.76,18.18,64.8,4800.0,150.0,4950.0
+2025-12,C04,Riverside Community Health,Dermatology,76,56,12,2,6,96,11435.52,15.79,58.33,2870.0,410.0,3280.0
+2025-12,C04,Riverside Community Health,General Practice,194,145,35,6,8,238,11616.78,18.04,60.92,4715.0,575.0,5290.0
+2025-12,C04,Riverside Community Health,Pediatrics,145,104,27,7,7,168,9070.32,18.62,61.9,5440.0,0.0,5440.0
+2026-01,C01,Downtown Medical Center,Cardiology,113,84,15,2,12,128,36865.92,13.27,65.63,5290.0,0.0,5290.0
+2026-01,C01,Downtown Medical Center,Dermatology,49,31,9,4,5,60,7627.8,18.37,51.67,2990.0,0.0,2990.0
+2026-01,C01,Downtown Medical Center,General Practice,323,234,58,12,19,350,24122.84,17.96,66.86,9600.0,1050.0,10650.0
+2026-01,C01,Downtown Medical Center,Obstetrics & Gynecology,145,107,24,2,12,160,29225.6,16.55,66.88,6160.0,470.0,6630.0
+2026-01,C01,Downtown Medical Center,Orthopedics,134,96,26,6,6,160,33989.6,19.4,60.0,8660.0,1120.0,9780.0
+2026-01,C01,Downtown Medical Center,Pediatrics,163,128,23,4,8,168,12689.04,14.11,76.19,3510.0,520.0,4030.0
+2026-01,C02,Lakeside Family Clinic,Cardiology,54,36,11,1,6,56,13440.0,20.37,64.29,3780.0,315.0,4095.0
+2026-01,C02,Lakeside Family Clinic,Dermatology,92,66,19,0,7,108,13992.48,20.65,61.11,3610.0,380.0,3990.0
+2026-01,C02,Lakeside Family Clinic,General Practice,414,313,68,10,23,448,28636.16,16.43,69.87,10220.0,400.0,10620.0
+2026-01,C02,Lakeside Family Clinic,Obstetrics & Gynecology,75,45,24,1,5,80,11922.4,32.0,56.25,5875.0,470.0,6345.0
+2026-01,C02,Lakeside Family Clinic,Orthopedics,63,44,12,6,1,70,12564.3,19.05,62.86,4950.0,275.0,5225.0
+2026-01,C02,Lakeside Family Clinic,Pediatrics,149,117,23,6,3,154,10883.18,15.44,75.97,4350.0,300.0,4650.0
+2026-01,C03,Westgate Specialty Center,Cardiology,53,37,10,0,6,56,16961.84,18.87,66.07,3100.0,0.0,3100.0
+2026-01,C03,Westgate Specialty Center,Dermatology,95,68,21,2,4,108,14963.4,22.11,62.96,5290.0,460.0,5750.0
+2026-01,C03,Westgate Specialty Center,General Practice,159,121,26,4,8,168,11425.68,16.35,72.02,3300.0,330.0,3630.0
+2026-01,C03,Westgate Specialty Center,Obstetrics & Gynecology,62,36,18,4,4,70,11452.0,29.03,51.43,5390.0,0.0,5390.0
+2026-01,C03,Westgate Specialty Center,Orthopedics,48,36,11,0,1,50,9822.5,22.92,72.0,2970.0,0.0,2970.0
+2026-01,C03,Westgate Specialty Center,Pediatrics,174,138,21,7,8,182,14161.42,12.07,75.82,4200.0,450.0,4650.0
+2026-01,C04,Riverside Community Health,Dermatology,88,62,16,2,8,96,11435.52,18.18,64.58,3690.0,0.0,3690.0
+2026-01,C04,Riverside Community Health,General Practice,208,151,41,10,6,224,10933.44,19.71,67.41,5865.0,115.0,5980.0
+2026-01,C04,Riverside Community Health,Pediatrics,171,131,23,7,10,182,9826.18,13.45,71.98,4800.0,0.0,4800.0
+2026-02,C01,Downtown Medical Center,Cardiology,116,97,8,1,10,128,36865.92,6.9,75.78,2835.0,960.0,3795.0
+2026-02,C01,Downtown Medical Center,Dermatology,55,39,12,3,1,60,7627.8,21.82,65.0,3450.0,0.0,3450.0
+2026-02,C01,Downtown Medical Center,General Practice,405,295,77,20,13,434,29900.36,19.01,67.97,13275.0,1075.0,14350.0
+2026-02,C01,Downtown Medical Center,Obstetrics & Gynecology,144,109,15,9,11,160,29225.6,10.42,68.13,5790.0,0.0,5790.0
+2026-02,C01,Downtown Medical Center,Orthopedics,129,96,21,8,4,150,31702.6,16.28,64.0,7840.0,820.0,8660.0
+2026-02,C01,Downtown Medical Center,Pediatrics,144,110,23,5,6,154,11631.62,15.97,71.43,3640.0,390.0,4030.0
+2026-02,C02,Lakeside Family Clinic,Cardiology,34,26,3,1,4,40,9600.0,8.82,65.0,1260.0,630.0,1890.0
+2026-02,C02,Lakeside Family Clinic,Dermatology,82,52,18,5,7,96,12437.76,21.95,54.17,4370.0,190.0,4560.0
+2026-02,C02,Lakeside Family Clinic,General Practice,396,299,70,10,17,420,26846.4,17.68,71.19,10460.0,760.0,11220.0
+2026-02,C02,Lakeside Family Clinic,Obstetrics & Gynecology,62,37,18,1,6,70,10432.1,29.03,52.86,4465.0,705.0,5170.0
+2026-02,C02,Lakeside Family Clinic,Orthopedics,62,44,10,5,3,70,12564.3,16.13,62.86,4125.0,275.0,4400.0
+2026-02,C02,Lakeside Family Clinic,Pediatrics,142,111,23,3,5,154,10883.18,16.2,72.08,3900.0,0.0,3900.0
+2026-02,C03,Westgate Specialty Center,Cardiology,52,39,10,0,3,56,16961.84,19.23,69.64,3100.0,0.0,3100.0
+2026-02,C03,Westgate Specialty Center,Dermatology,68,42,16,4,6,72,9975.6,23.53,58.33,4600.0,230.0,4830.0
+2026-02,C03,Westgate Specialty Center,General Practice,179,141,25,3,10,196,13329.96,13.97,71.94,3080.0,220.0,3300.0
+2026-02,C03,Westgate Specialty Center,Obstetrics & Gynecology,58,43,8,0,7,70,11452.0,13.79,61.43,1960.0,490.0,2450.0
+2026-02,C03,Westgate Specialty Center,Orthopedics,59,42,11,0,6,70,13751.5,18.64,60.0,2970.0,0.0,2970.0
+2026-02,C03,Westgate Specialty Center,Pediatrics,162,121,29,9,3,168,13072.08,17.9,72.02,5700.0,150.0,5850.0
+2026-02,C04,Riverside Community Health,Dermatology,86,57,19,4,6,96,11435.52,22.09,59.38,4715.0,0.0,4715.0
+2026-02,C04,Riverside Community Health,General Practice,195,134,43,9,9,210,10250.1,22.05,63.81,5980.0,345.0,6325.0
+2026-02,C04,Riverside Community Health,Pediatrics,157,117,29,5,6,168,9070.32,18.47,69.64,5440.0,160.0,5600.0
+2026-03,C01,Downtown Medical Center,Cardiology,116,93,8,4,11,128,36884.72,6.9,72.66,3750.0,0.0,3750.0
+2026-03,C01,Downtown Medical Center,Dermatology,91,62,20,1,8,108,13730.04,21.98,57.41,4830.0,230.0,5060.0
+2026-03,C01,Downtown Medical Center,General Practice,437,340,63,16,18,476,32739.28,14.42,71.43,10850.0,875.0,11725.0
+2026-03,C01,Downtown Medical Center,Obstetrics & Gynecology,130,99,16,6,9,150,27483.8,12.31,66.0,5020.0,260.0,5280.0
+2026-03,C01,Downtown Medical Center,Orthopedics,160,124,21,2,13,180,38238.3,13.13,68.89,6160.0,1640.0,7800.0
+2026-03,C01,Downtown Medical Center,Pediatrics,162,121,32,4,5,182,13746.46,19.75,66.48,4680.0,1040.0,5720.0
+2026-03,C02,Lakeside Family Clinic,Cardiology,66,55,3,4,4,72,17280.0,4.55,76.39,2205.0,630.0,2835.0
+2026-03,C02,Lakeside Family Clinic,Dermatology,87,63,15,0,9,96,12437.76,17.24,65.63,2850.0,190.0,3040.0
+2026-03,C02,Lakeside Family Clinic,General Practice,410,321,60,15,14,448,28296.8,14.63,71.65,9720.0,620.0,10340.0
+2026-03,C02,Lakeside Family Clinic,Obstetrics & Gynecology,73,43,19,2,9,90,13412.7,26.03,47.78,4935.0,0.0,4935.0
+2026-03,C02,Lakeside Family Clinic,Orthopedics,78,52,12,7,7,90,16154.1,15.38,57.78,5225.0,825.0,6050.0
+2026-03,C02,Lakeside Family Clinic,Pediatrics,161,132,18,3,8,182,12861.94,11.18,72.53,3150.0,450.0,3600.0
+2026-03,C03,Westgate Specialty Center,Cardiology,68,48,11,2,7,72,21808.08,16.18,66.67,4030.0,620.0,4650.0
+2026-03,C03,Westgate Specialty Center,Dermatology,87,53,22,5,7,96,13300.8,25.29,55.21,6210.0,690.0,6900.0
+2026-03,C03,Westgate Specialty Center,General Practice,227,170,38,11,8,252,17138.52,16.74,67.46,5390.0,550.0,5940.0
+2026-03,C03,Westgate Specialty Center,Obstetrics & Gynecology,88,60,21,2,5,100,16360.0,23.86,60.0,5635.0,0.0,5635.0
+2026-03,C03,Westgate Specialty Center,Orthopedics,80,63,13,3,1,90,17680.5,16.25,70.0,4320.0,810.0,5130.0
+2026-03,C03,Westgate Specialty Center,Pediatrics,157,136,13,1,7,182,14161.42,8.28,74.73,2100.0,300.0,2400.0
+2026-03,C04,Riverside Community Health,Dermatology,94,69,11,3,11,108,12864.96,11.7,63.89,2870.0,0.0,2870.0
+2026-03,C04,Riverside Community Health,General Practice,182,134,35,5,8,196,9566.76,19.23,68.37,4600.0,0.0,4600.0
+2026-03,C04,Riverside Community Health,Pediatrics,156,124,25,2,5,182,9826.18,16.03,68.13,4320.0,800.0,5120.0
+2026-04,C01,Downtown Medical Center,Cardiology,135,115,11,5,4,144,41474.16,8.15,79.86,4955.0,0.0,4955.0
+2026-04,C01,Downtown Medical Center,Dermatology,98,73,19,2,4,108,13730.04,19.39,67.59,4830.0,0.0,4830.0
+2026-04,C01,Downtown Medical Center,General Practice,409,307,63,23,16,448,31012.8,15.4,68.53,11575.0,500.0,12075.0
+2026-04,C01,Downtown Medical Center,Obstetrics & Gynecology,167,112,37,4,14,190,34790.2,22.16,58.95,9460.0,420.0,9880.0
+2026-04,C01,Downtown Medical Center,Orthopedics,147,105,23,4,15,170,35951.3,15.65,61.76,7360.0,820.0,8180.0
+2026-04,C01,Downtown Medical Center,Pediatrics,156,110,31,5,10,182,13746.46,19.87,60.44,4680.0,260.0,4940.0
+2026-04,C02,Lakeside Family Clinic,Cardiology,46,36,2,2,6,56,13440.0,4.35,64.29,1260.0,0.0,1260.0
+2026-04,C02,Lakeside Family Clinic,Dermatology,90,59,20,3,8,108,13992.48,22.22,54.63,4370.0,0.0,4370.0
+2026-04,C02,Lakeside Family Clinic,General Practice,334,263,47,11,13,364,22588.16,14.07,72.25,7420.0,540.0,7960.0
+2026-04,C02,Lakeside Family Clinic,Obstetrics & Gynecology,66,40,15,4,7,80,11922.4,22.73,50.0,4465.0,235.0,4700.0
+2026-04,C02,Lakeside Family Clinic,Orthopedics,81,56,13,3,9,90,16154.1,16.05,62.22,4400.0,0.0,4400.0
+2026-04,C02,Lakeside Family Clinic,Pediatrics,175,134,28,6,7,196,13851.32,16.0,68.37,5100.0,150.0,5250.0
+2026-04,C03,Westgate Specialty Center,Cardiology,68,57,2,2,7,72,21808.08,2.94,79.17,1240.0,930.0,2170.0
+2026-04,C03,Westgate Specialty Center,Dermatology,96,59,24,5,8,108,14963.4,25.0,54.63,6670.0,0.0,6670.0
+2026-04,C03,Westgate Specialty Center,General Practice,231,182,30,10,9,252,17138.52,12.99,72.22,4400.0,440.0,4840.0
+2026-04,C03,Westgate Specialty Center,Obstetrics & Gynecology,77,54,14,2,7,80,13088.0,18.18,67.5,3920.0,0.0,3920.0
+2026-04,C03,Westgate Specialty Center,Orthopedics,79,56,16,2,5,90,17680.5,20.25,62.22,4860.0,0.0,4860.0
+2026-04,C03,Westgate Specialty Center,Pediatrics,160,121,31,2,6,182,14161.42,19.38,66.48,4950.0,300.0,5250.0
+2026-04,C04,Riverside Community Health,Dermatology,95,69,17,3,6,108,12864.96,17.89,63.89,4100.0,205.0,4305.0
+2026-04,C04,Riverside Community Health,General Practice,209,169,29,4,7,238,11616.78,13.88,71.01,3795.0,230.0,4025.0
+2026-04,C04,Riverside Community Health,Pediatrics,156,119,27,3,7,182,9826.18,17.31,65.38,4800.0,640.0,5440.0
+2026-05,C01,Downtown Medical Center,Cardiology,120,92,14,1,13,128,36865.92,11.67,71.88,4755.0,670.0,5425.0
+2026-05,C01,Downtown Medical Center,Dermatology,79,50,16,4,9,84,10678.92,20.25,59.52,4600.0,230.0,4830.0
+2026-05,C01,Downtown Medical Center,General Practice,411,331,55,8,17,462,31826.2,13.38,71.65,8525.0,575.0,9100.0
+2026-05,C01,Downtown Medical Center,Obstetrics & Gynecology,131,88,24,7,12,160,29225.6,18.32,55.0,7160.0,260.0,7420.0
+2026-05,C01,Downtown Medical Center,Orthopedics,118,89,20,2,7,140,30066.2,16.95,63.57,5900.0,0.0,5900.0
+2026-05,C01,Downtown Medical Center,Pediatrics,142,108,25,4,5,168,12689.04,17.61,64.29,3770.0,0.0,3770.0
+2026-05,C02,Lakeside Family Clinic,Cardiology,56,42,8,0,6,56,13440.0,14.29,75.0,2520.0,0.0,2520.0
+2026-05,C02,Lakeside Family Clinic,Dermatology,87,59,13,3,12,108,13992.48,14.94,54.63,3040.0,0.0,3040.0
+2026-05,C02,Lakeside Family Clinic,General Practice,394,302,69,9,14,448,28636.16,17.51,67.41,10160.0,400.0,10560.0
+2026-05,C02,Lakeside Family Clinic,Obstetrics & Gynecology,71,42,19,3,7,80,11922.4,26.76,52.5,5170.0,0.0,5170.0
+2026-05,C02,Lakeside Family Clinic,Orthopedics,44,29,9,0,6,50,8974.5,20.45,58.0,2475.0,275.0,2750.0
+2026-05,C02,Lakeside Family Clinic,Pediatrics,142,108,25,3,6,154,10883.18,17.61,70.13,4200.0,300.0,4500.0
+2026-05,C03,Westgate Specialty Center,Cardiology,52,36,7,1,8,56,16961.84,13.46,64.29,2480.0,0.0,2480.0
+2026-05,C03,Westgate Specialty Center,Dermatology,92,65,19,2,6,108,14963.4,20.65,60.19,4830.0,0.0,4830.0
+2026-05,C03,Westgate Specialty Center,General Practice,181,146,24,5,6,210,14282.1,13.26,69.52,3190.0,330.0,3520.0
+2026-05,C03,Westgate Specialty Center,Obstetrics & Gynecology,58,46,7,1,4,70,11452.0,12.07,65.71,1960.0,245.0,2205.0
+2026-05,C03,Westgate Specialty Center,Orthopedics,55,42,7,1,5,70,13751.5,12.73,60.0,2160.0,0.0,2160.0
+2026-05,C03,Westgate Specialty Center,Pediatrics,164,130,23,6,5,182,14161.42,14.02,71.43,4350.0,600.0,4950.0
+2026-05,C04,Riverside Community Health,Dermatology,87,59,25,0,3,96,11435.52,28.74,61.46,5125.0,615.0,5740.0
+2026-05,C04,Riverside Community Health,General Practice,195,160,23,8,4,224,10933.44,11.79,71.43,3565.0,115.0,3680.0
+2026-05,C04,Riverside Community Health,Pediatrics,156,126,24,2,4,182,9826.18,15.38,69.23,4160.0,320.0,4480.0
+2026-06,C01,Downtown Medical Center,Cardiology,134,104,12,4,14,144,41474.16,8.96,72.22,5180.0,915.0,6095.0
+2026-06,C01,Downtown Medical Center,Dermatology,98,61,21,4,12,108,13730.04,21.43,56.48,5750.0,230.0,5980.0
+2026-06,C01,Downtown Medical Center,General Practice,392,292,75,9,16,448,30813.44,19.13,65.18,11500.0,550.0,12050.0
+2026-06,C01,Downtown Medical Center,Obstetrics & Gynecology,142,104,18,7,13,170,30967.4,12.68,61.18,5850.0,210.0,6060.0
+2026-06,C01,Downtown Medical Center,Orthopedics,130,88,22,7,13,150,31377.3,16.92,58.67,7940.0,280.0,8220.0
+2026-06,C01,Downtown Medical Center,Pediatrics,115,91,16,5,3,126,9516.78,13.91,72.22,2730.0,0.0,2730.0
+2026-06,C02,Lakeside Family Clinic,Cardiology,49,38,6,3,2,56,13440.0,12.24,67.86,2835.0,315.0,3150.0
+2026-06,C02,Lakeside Family Clinic,Dermatology,59,43,9,3,4,60,7773.6,15.25,71.67,2280.0,0.0,2280.0
+2026-06,C02,Lakeside Family Clinic,General Practice,413,295,88,9,21,476,30425.92,21.31,61.97,12620.0,920.0,13540.0
+2026-06,C02,Lakeside Family Clinic,Obstetrics & Gynecology,68,44,21,1,2,80,11922.4,30.88,55.0,5170.0,0.0,5170.0
+2026-06,C02,Lakeside Family Clinic,Orthopedics,60,44,8,3,5,70,12564.3,13.33,62.86,3025.0,275.0,3300.0
+2026-06,C02,Lakeside Family Clinic,Pediatrics,163,126,26,7,4,182,12861.94,15.95,69.23,4950.0,750.0,5700.0
+2026-06,C03,Westgate Specialty Center,Cardiology,51,38,6,4,3,56,16961.84,11.76,67.86,3100.0,0.0,3100.0
+2026-06,C03,Westgate Specialty Center,Dermatology,57,39,11,0,7,60,8313.0,19.3,65.0,2530.0,230.0,2760.0
+2026-06,C03,Westgate Specialty Center,General Practice,224,172,29,10,13,252,17138.52,12.95,68.25,4290.0,110.0,4400.0
+2026-06,C03,Westgate Specialty Center,Obstetrics & Gynecology,93,69,14,4,6,100,16360.0,15.05,69.0,4410.0,245.0,4655.0
+2026-06,C03,Westgate Specialty Center,Orthopedics,59,47,7,3,2,70,13751.5,11.86,67.14,2700.0,0.0,2700.0
+2026-06,C03,Westgate Specialty Center,Pediatrics,150,116,20,6,8,168,13072.08,13.33,69.05,3900.0,150.0,4050.0
+2026-06,C04,Riverside Community Health,Dermatology,91,62,21,0,8,108,12864.96,23.08,57.41,4305.0,410.0,4715.0
+2026-06,C04,Riverside Community Health,General Practice,215,172,35,4,4,238,11616.78,16.28,72.27,4485.0,115.0,4600.0
+2026-06,C04,Riverside Community Health,Pediatrics,111,85,21,1,4,126,6802.74,18.92,67.46,3520.0,0.0,3520.0
+2026-07,C01,Downtown Medical Center,Cardiology,126,91,13,7,15,144,41474.16,10.32,63.19,6250.0,670.0,6920.0
+2026-07,C01,Downtown Medical Center,Dermatology,97,65,22,6,4,108,13730.04,22.68,60.19,6440.0,0.0,6440.0
+2026-07,C01,Downtown Medical Center,General Practice,366,284,62,10,10,448,30614.08,16.94,63.39,9950.0,1425.0,11375.0
+2026-07,C01,Downtown Medical Center,Obstetrics & Gynecology,163,108,26,8,21,190,34790.2,15.95,56.84,8090.0,470.0,8560.0
+2026-07,C01,Downtown Medical Center,Orthopedics,138,101,23,3,11,170,35951.3,16.67,59.41,7040.0,540.0,7580.0
+2026-07,C01,Downtown Medical Center,Pediatrics,123,98,20,3,2,140,10574.2,16.26,70.0,2990.0,130.0,3120.0
+2026-07,C02,Lakeside Family Clinic,Cardiology,66,51,6,4,5,72,17280.0,9.09,70.83,3150.0,630.0,3780.0
+2026-07,C02,Lakeside Family Clinic,Dermatology,89,60,18,3,8,108,13992.48,20.22,55.56,3990.0,0.0,3990.0
+2026-07,C02,Lakeside Family Clinic,General Practice,399,290,83,12,14,476,30425.92,20.8,60.92,12180.0,780.0,12960.0
+2026-07,C02,Lakeside Family Clinic,Obstetrics & Gynecology,74,55,14,2,3,80,11922.4,18.92,68.75,3760.0,0.0,3760.0
+2026-07,C02,Lakeside Family Clinic,Orthopedics,76,60,12,2,2,90,16154.1,15.79,66.67,3850.0,550.0,4400.0
+2026-07,C02,Lakeside Family Clinic,Pediatrics,164,123,27,5,9,196,13851.32,16.46,62.76,4800.0,300.0,5100.0
+2026-07,C03,Westgate Specialty Center,Cardiology,61,43,8,1,9,72,21808.08,13.11,59.72,2790.0,310.0,3100.0
+2026-07,C03,Westgate Specialty Center,Dermatology,85,52,26,2,5,108,14963.4,30.59,48.15,6440.0,230.0,6670.0
+2026-07,C03,Westgate Specialty Center,General Practice,168,126,27,7,8,196,13329.96,16.07,64.29,3740.0,0.0,3740.0
+2026-07,C03,Westgate Specialty Center,Obstetrics & Gynecology,62,44,13,1,4,80,13088.0,20.97,55.0,3430.0,490.0,3920.0
+2026-07,C03,Westgate Specialty Center,Orthopedics,83,55,16,2,10,90,17680.5,19.28,61.11,4860.0,0.0,4860.0
+2026-07,C03,Westgate Specialty Center,Pediatrics,154,119,21,4,10,182,14161.42,13.64,65.38,3750.0,150.0,3900.0
+2026-07,C04,Riverside Community Health,Dermatology,74,47,19,1,7,84,10006.08,25.68,55.95,4100.0,410.0,4510.0
+2026-07,C04,Riverside Community Health,General Practice,198,143,35,11,9,238,11616.78,17.68,60.08,5290.0,115.0,5405.0
+2026-07,C04,Riverside Community Health,Pediatrics,131,88,24,10,9,154,8314.46,18.32,57.14,5440.0,480.0,5920.0
+2026-08,C01,Downtown Medical Center,Cardiology,101,76,10,6,9,112,32276.48,9.9,67.86,5090.0,335.0,5425.0
+2026-08,C01,Downtown Medical Center,Dermatology,71,45,19,3,4,84,10678.92,26.76,53.57,5060.0,0.0,5060.0
+2026-08,C01,Downtown Medical Center,General Practice,323,236,58,13,16,350,24023.16,17.96,67.43,9900.0,400.0,10300.0
+2026-08,C01,Downtown Medical Center,Obstetrics & Gynecology,142,94,32,6,10,160,29225.6,22.54,58.75,9180.0,0.0,9180.0
+2026-08,C01,Downtown Medical Center,Orthopedics,150,111,22,4,13,170,36276.6,14.67,65.29,6940.0,1080.0,8020.0
+2026-08,C01,Downtown Medical Center,Pediatrics,124,93,23,4,4,140,10574.2,18.55,66.43,3510.0,520.0,4030.0
+2026-08,C02,Lakeside Family Clinic,Cardiology,62,43,11,2,6,72,17280.0,17.74,59.72,4095.0,315.0,4410.0
+2026-08,C02,Lakeside Family Clinic,Dermatology,82,47,18,6,11,96,12437.76,21.95,48.96,4560.0,380.0,4940.0
+2026-08,C02,Lakeside Family Clinic,General Practice,444,341,74,16,13,476,30425.92,16.67,71.64,11720.0,1180.0,12900.0
+2026-08,C02,Lakeside Family Clinic,Obstetrics & Gynecology,61,38,15,2,6,70,10432.1,24.59,54.29,3995.0,470.0,4465.0
+2026-08,C02,Lakeside Family Clinic,Orthopedics,80,50,16,7,7,90,16154.1,20.0,55.56,6325.0,275.0,6600.0
+2026-08,C02,Lakeside Family Clinic,Pediatrics,168,135,24,5,4,182,12861.94,14.29,74.18,4350.0,150.0,4500.0
+2026-08,C03,Westgate Specialty Center,Cardiology,65,44,13,0,8,72,21808.08,20.0,61.11,4030.0,310.0,4340.0
+2026-08,C03,Westgate Specialty Center,Dermatology,83,55,17,2,9,96,13300.8,20.48,57.29,4370.0,0.0,4370.0
+2026-08,C03,Westgate Specialty Center,General Practice,212,162,39,6,5,238,16186.38,18.4,68.07,4950.0,220.0,5170.0
+2026-08,C03,Westgate Specialty Center,Obstetrics & Gynecology,71,45,14,4,8,90,14724.0,19.72,50.0,4410.0,245.0,4655.0
+2026-08,C03,Westgate Specialty Center,Orthopedics,83,59,13,6,5,90,17680.5,15.66,65.56,5130.0,0.0,5130.0
+2026-08,C03,Westgate Specialty Center,Pediatrics,112,86,17,6,3,126,9804.06,15.18,68.25,3450.0,300.0,3750.0
+2026-08,C04,Riverside Community Health,Dermatology,87,62,18,2,5,96,11435.52,20.69,64.58,4100.0,410.0,4510.0
+2026-08,C04,Riverside Community Health,General Practice,222,171,38,4,9,238,11616.78,17.12,71.85,4830.0,345.0,5175.0
+2026-08,C04,Riverside Community Health,Pediatrics,156,113,33,3,7,168,9070.32,21.15,67.26,5760.0,0.0,5760.0
+2026-09,C01,Downtown Medical Center,Cardiology,100,86,10,0,4,112,32257.68,10.0,76.79,3125.0,625.0,3750.0
+2026-09,C01,Downtown Medical Center,Dermatology,76,46,15,4,11,84,10678.92,19.74,54.76,4370.0,230.0,4600.0
+2026-09,C01,Downtown Medical Center,General Practice,426,335,63,16,12,476,32838.96,14.79,70.38,11125.0,1375.0,12500.0
+2026-09,C01,Downtown Medical Center,Obstetrics & Gynecology,160,124,19,5,12,180,32878.8,11.88,68.89,5540.0,470.0,6010.0
+2026-09,C01,Downtown Medical Center,Orthopedics,130,94,22,5,9,150,31702.6,16.92,62.67,7260.0,280.0,7540.0
+2026-09,C01,Downtown Medical Center,Pediatrics,142,111,19,6,6,154,11631.62,13.38,72.08,3250.0,260.0,3510.0
+2026-09,C02,Lakeside Family Clinic,Cardiology,58,47,3,3,5,64,15360.0,5.17,73.44,1890.0,0.0,1890.0
+2026-09,C02,Lakeside Family Clinic,Dermatology,85,57,14,6,8,108,13992.48,16.47,52.78,3800.0,0.0,3800.0
+2026-09,C02,Lakeside Family Clinic,General Practice,429,337,68,9,15,476,30425.92,15.85,70.8,9960.0,1360.0,11320.0
+2026-09,C02,Lakeside Family Clinic,Obstetrics & Gynecology,59,38,13,0,8,70,10432.1,22.03,54.29,3055.0,0.0,3055.0
+2026-09,C02,Lakeside Family Clinic,Orthopedics,74,60,12,0,2,80,14359.2,16.22,75.0,3300.0,0.0,3300.0
+2026-09,C02,Lakeside Family Clinic,Pediatrics,145,117,19,4,5,168,11872.56,13.1,69.64,3450.0,300.0,3750.0
+2026-09,C03,Westgate Specialty Center,Cardiology,44,30,6,2,6,56,16961.84,13.64,53.57,2480.0,0.0,2480.0
+2026-09,C03,Westgate Specialty Center,Dermatology,93,61,20,1,11,108,14963.4,21.51,56.48,4830.0,230.0,5060.0
+2026-09,C03,Westgate Specialty Center,General Practice,213,156,38,10,9,238,16186.38,17.84,65.55,5280.0,0.0,5280.0
+2026-09,C03,Westgate Specialty Center,Obstetrics & Gynecology,71,42,13,4,12,80,13088.0,18.31,52.5,4165.0,245.0,4410.0
+2026-09,C03,Westgate Specialty Center,Orthopedics,60,42,14,3,1,70,13751.5,23.33,60.0,4590.0,270.0,4860.0
+2026-09,C03,Westgate Specialty Center,Pediatrics,175,136,26,6,7,196,15250.76,14.86,69.39,4800.0,450.0,5250.0
+2026-09,C04,Riverside Community Health,Dermatology,101,69,21,2,9,120,14294.4,20.79,57.5,4715.0,0.0,4715.0
+2026-09,C04,Riverside Community Health,General Practice,195,156,28,7,4,224,10933.44,14.36,69.64,4025.0,345.0,4370.0
+2026-09,C04,Riverside Community Health,Pediatrics,162,126,24,7,5,182,9826.18,14.81,69.23,4960.0,480.0,5440.0
+2026-10,C01,Downtown Medical Center,Cardiology,128,97,16,6,9,144,41474.16,12.5,67.36,6830.0,335.0,7165.0
+2026-10,C01,Downtown Medical Center,Dermatology,100,61,22,6,11,108,13730.04,22.0,56.48,6440.0,230.0,6670.0
+2026-10,C01,Downtown Medical Center,General Practice,455,356,70,18,11,504,34665.12,15.38,70.63,12150.0,1550.0,13700.0
+2026-10,C01,Downtown Medical Center,Obstetrics & Gynecology,156,114,23,4,15,180,32878.8,14.74,63.33,6270.0,210.0,6480.0
+2026-10,C01,Downtown Medical Center,Orthopedics,129,96,19,4,10,150,31702.6,14.73,64.0,6240.0,540.0,6780.0
+2026-10,C01,Downtown Medical Center,Pediatrics,181,124,41,6,10,196,14803.88,22.65,63.27,6110.0,130.0,6240.0
+2026-10,C02,Lakeside Family Clinic,Cardiology,57,46,5,0,6,64,15360.0,8.77,71.88,1575.0,0.0,1575.0
+2026-10,C02,Lakeside Family Clinic,Dermatology,95,58,23,7,7,108,13992.48,24.21,53.7,5700.0,0.0,5700.0
+2026-10,C02,Lakeside Family Clinic,General Practice,439,341,61,24,13,476,30425.92,13.9,71.64,11240.0,260.0,11500.0
+2026-10,C02,Lakeside Family Clinic,Obstetrics & Gynecology,57,38,13,0,6,70,10432.1,22.81,54.29,3055.0,0.0,3055.0
+2026-10,C02,Lakeside Family Clinic,Orthopedics,71,53,14,2,2,80,14359.2,19.72,66.25,4400.0,550.0,4950.0
+2026-10,C02,Lakeside Family Clinic,Pediatrics,168,137,21,4,6,182,12861.94,12.5,75.27,3750.0,150.0,3900.0
+2026-10,C03,Westgate Specialty Center,Cardiology,67,47,9,2,9,72,21808.08,13.43,65.28,3410.0,620.0,4030.0
+2026-10,C03,Westgate Specialty Center,Dermatology,87,60,14,3,10,108,14963.4,16.09,55.56,3910.0,230.0,4140.0
+2026-10,C03,Westgate Specialty Center,General Practice,223,181,31,3,8,238,16186.38,13.9,76.05,3740.0,330.0,4070.0
+2026-10,C03,Westgate Specialty Center,Obstetrics & Gynecology,66,52,9,2,3,80,13088.0,13.64,65.0,2695.0,490.0,3185.0
+2026-10,C03,Westgate Specialty Center,Orthopedics,87,64,13,2,8,90,17680.5,14.94,71.11,4050.0,270.0,4320.0
+2026-10,C03,Westgate Specialty Center,Pediatrics,166,125,27,1,13,182,14161.42,16.27,68.68,4200.0,150.0,4350.0
+2026-10,C04,Riverside Community Health,Dermatology,90,57,13,4,16,96,11435.52,14.44,59.38,3485.0,205.0,3690.0
+2026-10,C04,Riverside Community Health,General Practice,231,178,39,4,10,252,12300.12,16.88,70.63,4945.0,345.0,5290.0
+2026-10,C04,Riverside Community Health,Pediatrics,179,136,28,4,11,196,10582.04,15.64,69.39,5120.0,160.0,5280.0
+2026-11,C01,Downtown Medical Center,Cardiology,95,76,9,0,10,112,32257.68,9.47,67.86,2790.0,625.0,3415.0
+2026-11,C01,Downtown Medical Center,Dermatology,92,62,16,1,13,96,12204.48,17.39,64.58,3910.0,0.0,3910.0
+2026-11,C01,Downtown Medical Center,General Practice,376,289,66,9,12,406,27874.84,17.55,71.18,10450.0,650.0,11100.0
+2026-11,C01,Downtown Medical Center,Obstetrics & Gynecology,125,92,16,5,12,140,25572.4,12.8,65.71,4960.0,1300.0,6260.0
+2026-11,C01,Downtown Medical Center,Orthopedics,144,102,22,6,14,160,33989.6,15.28,63.75,7560.0,1100.0,8660.0
+2026-11,C01,Downtown Medical Center,Pediatrics,139,103,24,4,8,154,11631.62,17.27,66.88,3640.0,0.0,3640.0
+2026-11,C02,Lakeside Family Clinic,Cardiology,67,56,6,0,5,72,17280.0,8.96,77.78,1890.0,315.0,2205.0
+2026-11,C02,Lakeside Family Clinic,Dermatology,77,52,18,4,3,84,10883.04,23.38,61.9,4180.0,190.0,4370.0
+2026-11,C02,Lakeside Family Clinic,General Practice,428,301,87,12,28,448,28636.16,20.33,67.19,13020.0,520.0,13540.0
+2026-11,C02,Lakeside Family Clinic,Obstetrics & Gynecology,67,45,13,6,3,80,11922.4,19.4,56.25,4465.0,0.0,4465.0
+2026-11,C02,Lakeside Family Clinic,Orthopedics,75,52,12,5,6,90,16154.1,16.0,57.78,4675.0,275.0,4950.0
+2026-11,C02,Lakeside Family Clinic,Pediatrics,160,119,29,4,8,168,11872.56,18.13,70.83,4950.0,150.0,5100.0
+2026-11,C03,Westgate Specialty Center,Cardiology,52,44,1,2,5,56,16961.84,1.92,78.57,930.0,620.0,1550.0
+2026-11,C03,Westgate Specialty Center,Dermatology,67,36,16,2,13,84,11638.2,23.88,42.86,4140.0,230.0,4370.0
+2026-11,C03,Westgate Specialty Center,General Practice,214,164,34,6,10,224,15234.24,15.89,73.21,4400.0,0.0,4400.0
+2026-11,C03,Westgate Specialty Center,Obstetrics & Gynecology,59,43,7,5,4,70,11452.0,11.86,61.43,2940.0,0.0,2940.0
+2026-11,C03,Westgate Specialty Center,Orthopedics,66,42,16,2,6,80,15716.0,24.24,52.5,4860.0,0.0,4860.0
+2026-11,C03,Westgate Specialty Center,Pediatrics,139,104,26,4,5,154,11982.74,18.71,67.53,4500.0,150.0,4650.0
+2026-11,C04,Riverside Community Health,Dermatology,81,50,21,2,8,96,11435.52,25.93,52.08,4715.0,0.0,4715.0
+2026-11,C04,Riverside Community Health,General Practice,186,136,36,7,7,210,10250.1,19.35,64.76,4945.0,115.0,5060.0
+2026-11,C04,Riverside Community Health,Pediatrics,129,93,27,4,5,140,7558.6,20.93,66.43,4960.0,0.0,4960.0

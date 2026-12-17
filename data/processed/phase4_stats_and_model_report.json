@@ -1,0 +1,669 @@
+{
+  "chi_square_tests": [
+    {
+      "hypothesis_test": "Lead-Time Bucket vs. No-Show (all historical)",
+      "feature": "lead_time_bucket",
+      "n": 53014,
+      "chi2": 1249.73,
+      "dof": 4,
+      "p_value": 2.6421334343677886e-269,
+      "p_value_display": "< 1e-16",
+      "cramers_v": 0.1535,
+      "effect_size_tier": "Moderate",
+      "min_group_noshow_pct": 3.91,
+      "max_group_noshow_pct": 21.76,
+      "spread_pp": 17.85
+    },
+    {
+      "hypothesis_test": "Booking Channel vs. No-Show (known channel)",
+      "feature": "booking_channel",
+      "n": 50374,
+      "chi2": 821.55,
+      "dof": 4,
+      "p_value": 1.6509098383197983e-176,
+      "p_value_display": "< 1e-16",
+      "cramers_v": 0.1277,
+      "effect_size_tier": "Moderate",
+      "min_group_noshow_pct": 0.97,
+      "max_group_noshow_pct": 19.95,
+      "spread_pp": 18.98
+    },
+    {
+      "hypothesis_test": "Insurance Type vs. No-Show",
+      "feature": "insurance_type",
+      "n": 53014,
+      "chi2": 550.5,
+      "dof": 3,
+      "p_value": 5.427335404107466e-119,
+      "p_value_display": "< 1e-16",
+      "cramers_v": 0.1019,
+      "effect_size_tier": "Moderate",
+      "min_group_noshow_pct": 10.82,
+      "max_group_noshow_pct": 22.35,
+      "spread_pp": 11.53
+    },
+    {
+      "hypothesis_test": "SMS Reminder (Sent vs. Not Sent, lead >= 1d)",
+      "feature": "sms_reminder_status",
+      "n": 43568,
+      "chi2": 269.51,
+      "dof": 1,
+      "p_value": 1.447839205779688e-60,
+      "p_value_display": "< 1e-16",
+      "cramers_v": 0.0787,
+      "effect_size_tier": "Small",
+      "min_group_noshow_pct": 17.17,
+      "max_group_noshow_pct": 23.72,
+      "spread_pp": 6.55
+    },
+    {
+      "hypothesis_test": "Prior No-Show Cohort (point-in-time) vs. No-Show",
+      "feature": "prior_noshow_cohort",
+      "n": 53014,
+      "chi2": 287.29,
+      "dof": 4,
+      "p_value": 5.9680237849711956e-61,
+      "p_value_display": "< 1e-16",
+      "cramers_v": 0.0736,
+      "effect_size_tier": "Small",
+      "min_group_noshow_pct": 14.2,
+      "max_group_noshow_pct": 23.35,
+      "spread_pp": 9.15
+    },
+    {
+      "hypothesis_test": "Slot Window (Mon AM / Fri PM / Other) vs. No-Show",
+      "feature": "slot_window",
+      "n": 53014,
+      "chi2": 254.19,
+      "dof": 2,
+      "p_value": 6.365840722027195e-56,
+      "p_value_display": "< 1e-16",
+      "cramers_v": 0.0692,
+      "effect_size_tier": "Small",
+      "min_group_noshow_pct": 15.92,
+      "max_group_noshow_pct": 23.33,
+      "spread_pp": 7.41
+    },
+    {
+      "hypothesis_test": "Specialty vs. No-Show",
+      "feature": "specialty",
+      "n": 53014,
+      "chi2": 191.14,
+      "dof": 5,
+      "p_value": 2.223631065551293e-39,
+      "p_value_display": "< 1e-16",
+      "cramers_v": 0.06,
+      "effect_size_tier": "Small",
+      "min_group_noshow_pct": 11.69,
+      "max_group_noshow_pct": 21.4,
+      "spread_pp": 9.71
+    },
+    {
+      "hypothesis_test": "New vs. Returning Patient vs. No-Show",
+      "feature": "is_new_patient",
+      "n": 53014,
+      "chi2": 41.79,
+      "dof": 1,
+      "p_value": 1.0139030150733476e-10,
+      "p_value_display": "1.014e-10",
+      "cramers_v": 0.0281,
+      "effect_size_tier": "Negligible",
+      "min_group_noshow_pct": 16.84,
+      "max_group_noshow_pct": 20.47,
+      "spread_pp": 3.63
+    }
+  ],
+  "mann_whitney_lead_time": {
+    "n_no_show": 9111,
+    "n_completed": 39178,
+    "no_show_median_days": 10.0,
+    "no_show_iqr_days": [
+      5.0,
+      23.0
+    ],
+    "no_show_mean_days": 18.25,
+    "completed_median_days": 7.0,
+    "completed_iqr_days": [
+      3.0,
+      16.0
+    ],
+    "completed_mean_days": 13.76,
+    "lead_time_skewness": 2.781,
+    "mann_whitney_u": 218105752.5,
+    "p_value": 5.326602218623744e-241,
+    "p_value_display": "< 1e-16",
+    "common_language_effect_size": 0.611,
+    "rank_biserial_r": 0.222
+  },
+  "logistic_regression_model": {
+    "modeling_population": "Active schedule at T-48h (excludes advance cancellations)",
+    "train_period": "2025-06-01 to 2026-07-31",
+    "test_period": "2026-08-01 to 2026-11-30 (4-month out-of-time holdout)",
+    "train_rows": 38765,
+    "test_rows": 11265,
+    "train_base_noshow_rate": 0.1833,
+    "test_base_noshow_rate": 0.1779,
+    "train_roc_auc": 0.7072,
+    "test_roc_auc": 0.7152,
+    "test_pr_auc": 0.3388,
+    "test_brier_score": 0.1336,
+    "test_mean_predicted_prob": 0.1813,
+    "high_risk_threshold": 0.22,
+    "low_risk_threshold": 0.15,
+    "at_threshold": {
+      "flagged_appointments": 3610,
+      "flagged_share_pct": 32.05,
+      "precision": 0.313,
+      "recall": 0.5639,
+      "specificity": 0.7322,
+      "f1_score": 0.4026,
+      "f2_score": 0.486,
+      "lift_over_base_rate": 1.76,
+      "confusion_matrix": {
+        "tn": 6781,
+        "fp": 2480,
+        "fn": 874,
+        "tp": 1130
+      }
+    },
+    "oot_tier_calibration": [
+      {
+        "risk_tier": "High Risk",
+        "appointments": 3610,
+        "share_of_appts_pct": 32.05,
+        "actual_no_shows": 1130,
+        "share_of_noshows_pct": 56.39,
+        "mean_predicted_prob_pct": 31.41,
+        "actual_no_show_rate_pct": 31.3,
+        "slot_lost_revenue": 226120
+      },
+      {
+        "risk_tier": "Medium Risk",
+        "appointments": 2715,
+        "share_of_appts_pct": 24.1,
+        "actual_no_shows": 478,
+        "share_of_noshows_pct": 23.85,
+        "mean_predicted_prob_pct": 18.26,
+        "actual_no_show_rate_pct": 17.61,
+        "slot_lost_revenue": 102050
+      },
+      {
+        "risk_tier": "Low Risk",
+        "appointments": 4940,
+        "share_of_appts_pct": 43.85,
+        "actual_no_shows": 396,
+        "share_of_noshows_pct": 19.76,
+        "mean_predicted_prob_pct": 8.35,
+        "actual_no_show_rate_pct": 8.02,
+        "slot_lost_revenue": 99750
+      }
+    ],
+    "top_positive_odds_ratios": [
+      {
+        "feature": "specialty_General Practice",
+        "log_odds_coef": 0.8971,
+        "odds_ratio": 2.4525
+      },
+      {
+        "feature": "lead_time_bucket_15+d",
+        "log_odds_coef": 0.8491,
+        "odds_ratio": 2.3375
+      },
+      {
+        "feature": "specialty_Dermatology",
+        "log_odds_coef": 0.526,
+        "odds_ratio": 1.6921
+      },
+      {
+        "feature": "specialty_Pediatrics",
+        "log_odds_coef": 0.4651,
+        "odds_ratio": 1.5922
+      },
+      {
+        "feature": "specialty_Obstetrics & Gynecology",
+        "log_odds_coef": 0.4623,
+        "odds_ratio": 1.5877
+      },
+      {
+        "feature": "insurance_type_Self-Pay",
+        "log_odds_coef": 0.4579,
+        "odds_ratio": 1.5808
+      },
+      {
+        "feature": "insurance_type_Medicaid",
+        "log_odds_coef": 0.4225,
+        "odds_ratio": 1.5257
+      },
+      {
+        "feature": "lead_time_bucket_8-14d",
+        "log_odds_coef": 0.4145,
+        "odds_ratio": 1.5136
+      }
+    ],
+    "top_protective_odds_ratios": [
+      {
+        "feature": "booking_channel_Walk-In",
+        "log_odds_coef": -1.4593,
+        "odds_ratio": 0.2324
+      },
+      {
+        "feature": "appointment_type_Urgent Care",
+        "log_odds_coef": -0.8662,
+        "odds_ratio": 0.4206
+      },
+      {
+        "feature": "appointment_type_Procedure",
+        "log_odds_coef": -0.4811,
+        "odds_ratio": 0.6181
+      },
+      {
+        "feature": "sms_reminder_status_Sent",
+        "log_odds_coef": -0.4557,
+        "odds_ratio": 0.634
+      },
+      {
+        "feature": "sms_reminder_status_Unknown",
+        "log_odds_coef": -0.4376,
+        "odds_ratio": 0.6456
+      },
+      {
+        "feature": "lead_time_bucket_Same-Day",
+        "log_odds_coef": -0.4022,
+        "odds_ratio": 0.6688
+      }
+    ],
+    "threshold_grid_preview": [
+      {
+        "threshold": 0.1,
+        "flagged_share": 0.7713,
+        "precision": 0.2236,
+        "recall": 0.9408,
+        "f2_score": 0.5731,
+        "net_expected_value": 247146.38
+      },
+      {
+        "threshold": 0.11,
+        "flagged_share": 0.7379,
+        "precision": 0.2287,
+        "recall": 0.9204,
+        "f2_score": 0.5735,
+        "net_expected_value": 242187.94
+      },
+      {
+        "threshold": 0.12,
+        "flagged_share": 0.7004,
+        "precision": 0.2346,
+        "recall": 0.8963,
+        "f2_score": 0.5731,
+        "net_expected_value": 236671.5
+      },
+      {
+        "threshold": 0.13,
+        "flagged_share": 0.6621,
+        "precision": 0.2418,
+        "recall": 0.8732,
+        "f2_score": 0.5736,
+        "net_expected_value": 231695.31
+      },
+      {
+        "threshold": 0.14,
+        "flagged_share": 0.6224,
+        "precision": 0.2481,
+        "recall": 0.8423,
+        "f2_score": 0.5695,
+        "net_expected_value": 223818.94
+      },
+      {
+        "threshold": 0.15,
+        "flagged_share": 0.5832,
+        "precision": 0.2543,
+        "recall": 0.8091,
+        "f2_score": 0.5633,
+        "net_expected_value": 215239.5
+      },
+      {
+        "threshold": 0.16,
+        "flagged_share": 0.5443,
+        "precision": 0.262,
+        "recall": 0.7777,
+        "f2_score": 0.558,
+        "net_expected_value": 207529.88
+      },
+      {
+        "threshold": 0.17,
+        "flagged_share": 0.5053,
+        "precision": 0.2716,
+        "recall": 0.7484,
+        "f2_score": 0.5539,
+        "net_expected_value": 200088.0
+      },
+      {
+        "threshold": 0.18,
+        "flagged_share": 0.4672,
+        "precision": 0.2802,
+        "recall": 0.7141,
+        "f2_score": 0.5452,
+        "net_expected_value": 191703.5
+      },
+      {
+        "threshold": 0.19,
+        "flagged_share": 0.4301,
+        "precision": 0.2884,
+        "recall": 0.6767,
+        "f2_score": 0.5331,
+        "net_expected_value": 181434.69
+      },
+      {
+        "threshold": 0.2,
+        "flagged_share": 0.3945,
+        "precision": 0.2946,
+        "recall": 0.634,
+        "f2_score": 0.5153,
+        "net_expected_value": 170393.69
+      },
+      {
+        "threshold": 0.21,
+        "flagged_share": 0.3604,
+        "precision": 0.3024,
+        "recall": 0.5943,
+        "f2_score": 0.4981,
+        "net_expected_value": 159940.19
+      },
+      {
+        "threshold": 0.22,
+        "flagged_share": 0.3287,
+        "precision": 0.3111,
+        "recall": 0.5578,
+        "f2_score": 0.4814,
+        "net_expected_value": 150659.81
+      },
+      {
+        "threshold": 0.23,
+        "flagged_share": 0.2991,
+        "precision": 0.3184,
+        "recall": 0.5195,
+        "f2_score": 0.4612,
+        "net_expected_value": 140196.81
+      },
+      {
+        "threshold": 0.24,
+        "flagged_share": 0.2726,
+        "precision": 0.3245,
+        "recall": 0.4826,
+        "f2_score": 0.4398,
+        "net_expected_value": 130237.56
+      },
+      {
+        "threshold": 0.25,
+        "flagged_share": 0.2453,
+        "precision": 0.3334,
+        "recall": 0.446,
+        "f2_score": 0.4178,
+        "net_expected_value": 120479.06
+      },
+      {
+        "threshold": 0.26,
+        "flagged_share": 0.2211,
+        "precision": 0.3416,
+        "recall": 0.412,
+        "f2_score": 0.3957,
+        "net_expected_value": 111948.69
+      },
+      {
+        "threshold": 0.27,
+        "flagged_share": 0.1998,
+        "precision": 0.3489,
+        "recall": 0.3802,
+        "f2_score": 0.3735,
+        "net_expected_value": 103208.5
+      },
+      {
+        "threshold": 0.28,
+        "flagged_share": 0.1802,
+        "precision": 0.3583,
+        "recall": 0.3522,
+        "f2_score": 0.3534,
+        "net_expected_value": 95960.94
+      },
+      {
+        "threshold": 0.29,
+        "flagged_share": 0.1617,
+        "precision": 0.3639,
+        "recall": 0.321,
+        "f2_score": 0.3287,
+        "net_expected_value": 87617.56
+      },
+      {
+        "threshold": 0.3,
+        "flagged_share": 0.1442,
+        "precision": 0.3695,
+        "recall": 0.2906,
+        "f2_score": 0.3035,
+        "net_expected_value": 79526.31
+      },
+      {
+        "threshold": 0.31,
+        "flagged_share": 0.1284,
+        "precision": 0.379,
+        "recall": 0.2654,
+        "f2_score": 0.2823,
+        "net_expected_value": 72855.56
+      },
+      {
+        "threshold": 0.32,
+        "flagged_share": 0.1148,
+        "precision": 0.3871,
+        "recall": 0.2423,
+        "f2_score": 0.2619,
+        "net_expected_value": 66826.81
+      },
+      {
+        "threshold": 0.33,
+        "flagged_share": 0.1019,
+        "precision": 0.3958,
+        "recall": 0.2199,
+        "f2_score": 0.2414,
+        "net_expected_value": 60836.06
+      },
+      {
+        "threshold": 0.34,
+        "flagged_share": 0.0905,
+        "precision": 0.4028,
+        "recall": 0.199,
+        "f2_score": 0.2214,
+        "net_expected_value": 55079.44
+      },
+      {
+        "threshold": 0.35,
+        "flagged_share": 0.0796,
+        "precision": 0.4106,
+        "recall": 0.1783,
+        "f2_score": 0.201,
+        "net_expected_value": 49503.06
+      },
+      {
+        "threshold": 0.36,
+        "flagged_share": 0.07,
+        "precision": 0.4211,
+        "recall": 0.1608,
+        "f2_score": 0.1835,
+        "net_expected_value": 44777.31
+      },
+      {
+        "threshold": 0.37,
+        "flagged_share": 0.0615,
+        "precision": 0.4245,
+        "recall": 0.1424,
+        "f2_score": 0.1642,
+        "net_expected_value": 39670.94
+      },
+      {
+        "threshold": 0.38,
+        "flagged_share": 0.0543,
+        "precision": 0.4363,
+        "recall": 0.1292,
+        "f2_score": 0.1503,
+        "net_expected_value": 36032.69
+      },
+      {
+        "threshold": 0.39,
+        "flagged_share": 0.0476,
+        "precision": 0.444,
+        "recall": 0.1154,
+        "f2_score": 0.1354,
+        "net_expected_value": 32117.19
+      },
+      {
+        "threshold": 0.4,
+        "flagged_share": 0.041,
+        "precision": 0.4572,
+        "recall": 0.1023,
+        "f2_score": 0.1211,
+        "net_expected_value": 28657.06
+      },
+      {
+        "threshold": 0.41,
+        "flagged_share": 0.0353,
+        "precision": 0.4617,
+        "recall": 0.0889,
+        "f2_score": 0.1061,
+        "net_expected_value": 25003.62
+      },
+      {
+        "threshold": 0.42,
+        "flagged_share": 0.0302,
+        "precision": 0.4676,
+        "recall": 0.0771,
+        "f2_score": 0.0926,
+        "net_expected_value": 21809.44
+      },
+      {
+        "threshold": 0.43,
+        "flagged_share": 0.0264,
+        "precision": 0.4746,
+        "recall": 0.0682,
+        "f2_score": 0.0823,
+        "net_expected_value": 19429.0
+      },
+      {
+        "threshold": 0.44,
+        "flagged_share": 0.0232,
+        "precision": 0.4817,
+        "recall": 0.0611,
+        "f2_score": 0.074,
+        "net_expected_value": 17331.75
+      },
+      {
+        "threshold": 0.45,
+        "flagged_share": 0.0199,
+        "precision": 0.4857,
+        "recall": 0.0526,
+        "f2_score": 0.064,
+        "net_expected_value": 14652.75
+      }
+    ]
+  },
+  "upcoming_schedule_scoring": {
+    "total_upcoming_scheduled": 1221,
+    "total_expected_revenue_at_risk": 55325.17,
+    "tiers": [
+      {
+        "risk_tier": "High Risk",
+        "scheduled_slots": 501,
+        "mean_risk_score": 0.3268622754491018,
+        "gross_consult_fees": 101580,
+        "expected_revenue_at_risk": 33009.11,
+        "overbook_eligible_slots": 349
+      },
+      {
+        "risk_tier": "Medium Risk",
+        "scheduled_slots": 318,
+        "mean_risk_score": 0.18527830188679245,
+        "gross_consult_fees": 66225,
+        "expected_revenue_at_risk": 12284.43,
+        "overbook_eligible_slots": 0
+      },
+      {
+        "risk_tier": "Low Risk",
+        "scheduled_slots": 402,
+        "mean_risk_score": 0.1070542288557214,
+        "gross_consult_fees": 95605,
+        "expected_revenue_at_risk": 10031.63,
+        "overbook_eligible_slots": 0
+      }
+    ]
+  },
+  "business_impact_simulation": {
+    "context": {
+      "baseline_monthly_noshow_lost_revenue": 90373.61,
+      "baseline_monthly_net_revenue_leakage": 112538.06,
+      "baseline_monthly_unbilled_visit_leakage": 6667.5,
+      "baseline_provider_utilization_pct": 65.68,
+      "targeted_share_of_oot_noshows_pct": 64.72,
+      "monthly_outreach_cost": 1865.25
+    },
+    "scenarios": [
+      {
+        "scenario": "Conservative (20% Reduction)",
+        "assumed_noshow_reduction_pct": 20.0,
+        "targeted_appts_per_month": 1145.5,
+        "overbooked_sessions_per_month": 169.2,
+        "recovered_visits_per_month": 141.9,
+        "outreach_recovered_rev_monthly": 11304.5,
+        "overbook_recovered_rev_monthly": 13199.56,
+        "gross_recovered_rev_monthly": 24504.06,
+        "program_cost_monthly": 3621.04,
+        "net_recovered_rev_monthly": 20883.02,
+        "net_recovered_rev_annual": 250596.22,
+        "pct_of_noshow_leakage_recovered": 23.11,
+        "projected_utilization_lift_pp": 4.28,
+        "projected_utilization_pct": 69.96,
+        "roi_multiple": 5.8
+      },
+      {
+        "scenario": "Base Case (25% Reduction)",
+        "assumed_noshow_reduction_pct": 25.0,
+        "targeted_appts_per_month": 1145.5,
+        "overbooked_sessions_per_month": 169.2,
+        "recovered_visits_per_month": 160.7,
+        "outreach_recovered_rev_monthly": 14130.62,
+        "overbook_recovered_rev_monthly": 13637.54,
+        "gross_recovered_rev_monthly": 27768.16,
+        "program_cost_monthly": 3907.18,
+        "net_recovered_rev_monthly": 23860.98,
+        "net_recovered_rev_annual": 286331.73,
+        "pct_of_noshow_leakage_recovered": 26.4,
+        "projected_utilization_lift_pp": 4.85,
+        "projected_utilization_pct": 70.53,
+        "roi_multiple": 6.1
+      },
+      {
+        "scenario": "Stretch (30% Reduction)",
+        "assumed_noshow_reduction_pct": 30.0,
+        "targeted_appts_per_month": 1145.5,
+        "overbooked_sessions_per_month": 169.2,
+        "recovered_visits_per_month": 178.9,
+        "outreach_recovered_rev_monthly": 16956.75,
+        "overbook_recovered_rev_monthly": 13968.92,
+        "gross_recovered_rev_monthly": 30925.67,
+        "program_cost_monthly": 4227.43,
+        "net_recovered_rev_monthly": 26698.24,
+        "net_recovered_rev_annual": 320378.92,
+        "pct_of_noshow_leakage_recovered": 29.54,
+        "projected_utilization_lift_pp": 5.4,
+        "projected_utilization_pct": 71.08,
+        "roi_multiple": 6.3
+      }
+    ]
+  },
+  "bi_exports": {
+    "bi_executive_monthly_kpis.csv": 18,
+    "bi_clinic_specialty_monthly.csv": 378,
+    "bi_doctor_scorecard.csv": 26,
+    "bi_leadtime_sms_channel_cube.csv": 3358,
+    "bi_day_time_slot_heatmap.csv": 504,
+    "bi_upcoming_appointments_risk_worklist.csv": 1221,
+    "bi_roi_scenarios.csv": 3,
+    "bi_statistical_tests.csv": 8
+  }
+}

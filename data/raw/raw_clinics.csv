@@ -1,0 +1,5 @@
+clinic_id,clinic_name,city,operating_hours_per_day,exam_rooms
+C01,Downtown Medical Center,Austin,10,14
+C02,Lakeside Family Clinic  ,Round Rock,9,10
+C03,Westgate Specialty Center,CEDAR PARK,10,9
+C04,Riverside Community Health  ,Pflugerville,8,5

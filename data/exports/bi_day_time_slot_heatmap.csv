@@ -1,0 +1,505 @@
+clinic_id,clinic_name,specialty,day_of_week_num,day_of_week,slot_hour,time_of_day_bucket,scheduled_appointments,completed_visits,no_show_visits,same_day_cancels,slot_revenue_leakage
+C01,Downtown Medical Center,Dermatology,0,Monday,8,Morning (8-12),131,81,29,6,8050.0
+C01,Downtown Medical Center,General Practice,0,Monday,8,Morning (8-12),136,96,32,3,5250.0
+C01,Downtown Medical Center,Orthopedics,0,Monday,8,Morning (8-12),61,38,18,1,4940.0
+C01,Downtown Medical Center,Pediatrics,0,Monday,8,Morning (8-12),125,87,27,7,4420.0
+C02,Lakeside Family Clinic,Cardiology,0,Monday,8,Morning (8-12),66,48,10,3,4095.0
+C02,Lakeside Family Clinic,General Practice,0,Monday,8,Morning (8-12),273,183,73,7,10320.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,0,Monday,8,Morning (8-12),124,70,37,10,11045.0
+C02,Lakeside Family Clinic,Orthopedics,0,Monday,8,Morning (8-12),128,81,28,14,11550.0
+C02,Lakeside Family Clinic,Pediatrics,0,Monday,8,Morning (8-12),130,97,27,4,4650.0
+C03,Westgate Specialty Center,Cardiology,0,Monday,8,Morning (8-12),67,46,11,3,4340.0
+C03,Westgate Specialty Center,General Practice,0,Monday,8,Morning (8-12),131,91,29,5,3740.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,0,Monday,8,Morning (8-12),58,34,17,4,5145.0
+C03,Westgate Specialty Center,Orthopedics,0,Monday,8,Morning (8-12),63,41,13,3,4320.0
+C04,Riverside Community Health,General Practice,0,Monday,8,Morning (8-12),129,97,26,3,3335.0
+C01,Downtown Medical Center,Dermatology,0,Monday,9,Morning (8-12),63,34,15,3,4140.0
+C01,Downtown Medical Center,General Practice,0,Monday,9,Morning (8-12),62,43,8,4,1800.0
+C01,Downtown Medical Center,Orthopedics,0,Monday,9,Morning (8-12),65,42,13,2,3900.0
+C01,Downtown Medical Center,Pediatrics,0,Monday,9,Morning (8-12),65,45,14,3,2210.0
+C02,Lakeside Family Clinic,Cardiology,0,Monday,9,Morning (8-12),67,48,12,2,4410.0
+C02,Lakeside Family Clinic,General Practice,0,Monday,9,Morning (8-12),268,193,62,9,9380.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,0,Monday,9,Morning (8-12),64,40,17,1,4230.0
+C02,Lakeside Family Clinic,Orthopedics,0,Monday,9,Morning (8-12),62,45,9,3,3300.0
+C02,Lakeside Family Clinic,Pediatrics,0,Monday,9,Morning (8-12),135,90,32,9,6150.0
+C03,Westgate Specialty Center,Cardiology,0,Monday,9,Morning (8-12),63,42,11,2,4030.0
+C03,Westgate Specialty Center,General Practice,0,Monday,9,Morning (8-12),67,43,18,3,2310.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,0,Monday,9,Morning (8-12),61,36,19,0,4655.0
+C03,Westgate Specialty Center,Orthopedics,0,Monday,9,Morning (8-12),64,39,15,5,5400.0
+C04,Riverside Community Health,General Practice,0,Monday,9,Morning (8-12),130,88,33,2,4025.0
+C01,Downtown Medical Center,Dermatology,0,Monday,10,Morning (8-12),62,35,15,3,4140.0
+C01,Downtown Medical Center,General Practice,0,Monday,10,Morning (8-12),132,93,24,8,4800.0
+C01,Downtown Medical Center,Orthopedics,0,Monday,10,Morning (8-12),62,43,12,3,3900.0
+C01,Downtown Medical Center,Pediatrics,0,Monday,10,Morning (8-12),136,99,29,3,4160.0
+C02,Lakeside Family Clinic,Cardiology,0,Monday,10,Morning (8-12),64,45,8,5,4095.0
+C02,Lakeside Family Clinic,General Practice,0,Monday,10,Morning (8-12),263,194,47,13,7880.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,0,Monday,10,Morning (8-12),64,46,13,2,3525.0
+C02,Lakeside Family Clinic,Orthopedics,0,Monday,10,Morning (8-12),67,44,16,2,4950.0
+C02,Lakeside Family Clinic,Pediatrics,0,Monday,10,Morning (8-12),131,99,23,5,4200.0
+C03,Westgate Specialty Center,Cardiology,0,Monday,10,Morning (8-12),65,42,9,4,4030.0
+C03,Westgate Specialty Center,General Practice,0,Monday,10,Morning (8-12),129,90,27,5,3520.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,0,Monday,10,Morning (8-12),62,38,15,4,4655.0
+C03,Westgate Specialty Center,Orthopedics,0,Monday,10,Morning (8-12),65,51,10,2,3240.0
+C04,Riverside Community Health,General Practice,0,Monday,10,Morning (8-12),136,86,40,4,5060.0
+C01,Downtown Medical Center,Dermatology,0,Monday,11,Morning (8-12),63,41,19,0,4370.0
+C01,Downtown Medical Center,General Practice,0,Monday,11,Morning (8-12),63,52,8,3,1650.0
+C01,Downtown Medical Center,Orthopedics,0,Monday,11,Morning (8-12),62,42,12,4,4160.0
+C01,Downtown Medical Center,Pediatrics,0,Monday,11,Morning (8-12),65,49,12,1,1690.0
+C02,Lakeside Family Clinic,Cardiology,0,Monday,11,Morning (8-12),67,54,11,0,3465.0
+C02,Lakeside Family Clinic,General Practice,0,Monday,11,Morning (8-12),138,93,35,4,5020.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,0,Monday,11,Morning (8-12),64,38,19,2,4935.0
+C02,Lakeside Family Clinic,Orthopedics,0,Monday,11,Morning (8-12),59,44,6,4,2750.0
+C02,Lakeside Family Clinic,Pediatrics,0,Monday,11,Morning (8-12),68,50,16,1,2550.0
+C03,Westgate Specialty Center,Cardiology,0,Monday,11,Morning (8-12),65,48,6,4,3100.0
+C03,Westgate Specialty Center,General Practice,0,Monday,11,Morning (8-12),62,44,8,5,1430.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,0,Monday,11,Morning (8-12),60,40,11,4,3675.0
+C03,Westgate Specialty Center,Orthopedics,0,Monday,11,Morning (8-12),66,47,13,3,4320.0
+C04,Riverside Community Health,General Practice,0,Monday,11,Morning (8-12),127,87,32,5,4255.0
+C01,Downtown Medical Center,Dermatology,0,Monday,12,Afternoon (12-16),65,48,11,0,2530.0
+C01,Downtown Medical Center,General Practice,0,Monday,12,Afternoon (12-16),131,95,24,6,4500.0
+C01,Downtown Medical Center,Orthopedics,0,Monday,12,Afternoon (12-16),62,44,12,2,3640.0
+C01,Downtown Medical Center,Pediatrics,0,Monday,12,Afternoon (12-16),128,109,11,1,1560.0
+C02,Lakeside Family Clinic,Cardiology,0,Monday,12,Afternoon (12-16),68,58,6,1,2205.0
+C02,Lakeside Family Clinic,General Practice,0,Monday,12,Afternoon (12-16),264,195,45,11,7280.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,0,Monday,12,Afternoon (12-16),64,43,17,0,3995.0
+C02,Lakeside Family Clinic,Orthopedics,0,Monday,12,Afternoon (12-16),61,43,9,2,3025.0
+C02,Lakeside Family Clinic,Pediatrics,0,Monday,12,Afternoon (12-16),125,95,15,3,2700.0
+C03,Westgate Specialty Center,General Practice,0,Monday,12,Afternoon (12-16),129,95,24,4,3080.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,0,Monday,12,Afternoon (12-16),61,41,13,2,3675.0
+C03,Westgate Specialty Center,Orthopedics,0,Monday,12,Afternoon (12-16),64,51,8,1,2430.0
+C04,Riverside Community Health,General Practice,0,Monday,12,Afternoon (12-16),137,100,23,10,3795.0
+C01,Downtown Medical Center,Dermatology,0,Monday,13,Afternoon (12-16),131,81,25,9,7820.0
+C01,Downtown Medical Center,General Practice,0,Monday,13,Afternoon (12-16),66,53,9,3,1800.0
+C01,Downtown Medical Center,Orthopedics,0,Monday,13,Afternoon (12-16),67,46,11,4,3900.0
+C01,Downtown Medical Center,Pediatrics,0,Monday,13,Afternoon (12-16),65,50,11,0,1430.0
+C02,Lakeside Family Clinic,Cardiology,0,Monday,13,Afternoon (12-16),65,50,8,2,3150.0
+C02,Lakeside Family Clinic,General Practice,0,Monday,13,Afternoon (12-16),269,210,38,11,6340.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,0,Monday,13,Afternoon (12-16),131,92,18,7,5875.0
+C02,Lakeside Family Clinic,Orthopedics,0,Monday,13,Afternoon (12-16),124,90,20,7,7425.0
+C02,Lakeside Family Clinic,Pediatrics,0,Monday,13,Afternoon (12-16),135,103,22,5,4050.0
+C03,Westgate Specialty Center,Cardiology,0,Monday,13,Afternoon (12-16),65,46,11,4,4650.0
+C03,Westgate Specialty Center,General Practice,0,Monday,13,Afternoon (12-16),63,50,8,1,990.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,0,Monday,13,Afternoon (12-16),62,44,12,4,3920.0
+C03,Westgate Specialty Center,Orthopedics,0,Monday,13,Afternoon (12-16),60,43,13,1,3780.0
+C04,Riverside Community Health,General Practice,0,Monday,13,Afternoon (12-16),128,101,18,8,2990.0
+C01,Downtown Medical Center,Dermatology,0,Monday,14,Afternoon (12-16),65,47,14,2,3680.0
+C01,Downtown Medical Center,General Practice,0,Monday,14,Afternoon (12-16),133,105,17,5,3300.0
+C01,Downtown Medical Center,Orthopedics,0,Monday,14,Afternoon (12-16),63,43,12,2,3640.0
+C01,Downtown Medical Center,Pediatrics,0,Monday,14,Afternoon (12-16),134,98,24,2,3380.0
+C02,Lakeside Family Clinic,Cardiology,0,Monday,14,Afternoon (12-16),67,52,7,3,3150.0
+C02,Lakeside Family Clinic,General Practice,0,Monday,14,Afternoon (12-16),134,101,22,5,3540.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,0,Monday,14,Afternoon (12-16),61,42,11,3,3290.0
+C02,Lakeside Family Clinic,Orthopedics,0,Monday,14,Afternoon (12-16),68,46,16,2,4950.0
+C02,Lakeside Family Clinic,Pediatrics,0,Monday,14,Afternoon (12-16),63,52,10,0,1500.0
+C03,Westgate Specialty Center,Cardiology,0,Monday,14,Afternoon (12-16),67,47,8,5,4030.0
+C03,Westgate Specialty Center,General Practice,0,Monday,14,Afternoon (12-16),128,99,17,3,2200.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,0,Monday,14,Afternoon (12-16),61,44,11,2,3185.0
+C03,Westgate Specialty Center,Orthopedics,0,Monday,14,Afternoon (12-16),67,48,13,3,4320.0
+C04,Riverside Community Health,General Practice,0,Monday,14,Afternoon (12-16),126,96,22,3,2875.0
+C01,Downtown Medical Center,Dermatology,0,Monday,15,Afternoon (12-16),66,47,10,2,2760.0
+C01,Downtown Medical Center,General Practice,0,Monday,15,Afternoon (12-16),61,43,14,3,2550.0
+C01,Downtown Medical Center,Orthopedics,0,Monday,15,Afternoon (12-16),66,56,5,1,1560.0
+C01,Downtown Medical Center,Pediatrics,0,Monday,15,Afternoon (12-16),64,54,8,1,1170.0
+C02,Lakeside Family Clinic,Cardiology,0,Monday,15,Afternoon (12-16),63,42,12,5,5355.0
+C02,Lakeside Family Clinic,General Practice,0,Monday,15,Afternoon (12-16),267,208,47,7,7020.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,0,Monday,15,Afternoon (12-16),66,43,13,2,3525.0
+C02,Lakeside Family Clinic,Orthopedics,0,Monday,15,Afternoon (12-16),60,46,5,3,2200.0
+C02,Lakeside Family Clinic,Pediatrics,0,Monday,15,Afternoon (12-16),136,105,24,4,4200.0
+C03,Westgate Specialty Center,Cardiology,0,Monday,15,Afternoon (12-16),68,45,11,4,4650.0
+C03,Westgate Specialty Center,General Practice,0,Monday,15,Afternoon (12-16),64,48,9,5,1540.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,0,Monday,15,Afternoon (12-16),60,41,12,0,2940.0
+C03,Westgate Specialty Center,Orthopedics,0,Monday,15,Afternoon (12-16),66,45,12,3,4050.0
+C01,Downtown Medical Center,Dermatology,0,Monday,16,Late Afternoon (16+),63,46,9,3,2760.0
+C01,Downtown Medical Center,General Practice,0,Monday,16,Late Afternoon (16+),134,98,23,6,4350.0
+C01,Downtown Medical Center,Orthopedics,0,Monday,16,Late Afternoon (16+),63,50,7,2,2340.0
+C01,Downtown Medical Center,Pediatrics,0,Monday,16,Late Afternoon (16+),133,102,19,7,3380.0
+C03,Westgate Specialty Center,Cardiology,0,Monday,16,Late Afternoon (16+),63,46,12,0,3720.0
+C03,Westgate Specialty Center,General Practice,0,Monday,16,Late Afternoon (16+),128,92,24,7,3410.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,0,Monday,16,Late Afternoon (16+),60,37,20,1,5145.0
+C03,Westgate Specialty Center,Orthopedics,0,Monday,16,Late Afternoon (16+),62,46,9,1,2700.0
+C01,Downtown Medical Center,Dermatology,0,Monday,17,Late Afternoon (16+),65,40,19,3,5060.0
+C01,Downtown Medical Center,Orthopedics,0,Monday,17,Late Afternoon (16+),63,44,12,1,3380.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,0,Monday,17,Late Afternoon (16+),63,43,12,2,3430.0
+C03,Westgate Specialty Center,Orthopedics,0,Monday,17,Late Afternoon (16+),62,48,9,0,2430.0
+C01,Downtown Medical Center,Cardiology,1,Tuesday,8,Morning (8-12),126,98,15,2,5335.0
+C01,Downtown Medical Center,General Practice,1,Tuesday,8,Morning (8-12),131,102,20,4,3000.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,1,Tuesday,8,Morning (8-12),65,48,13,1,3640.0
+C01,Downtown Medical Center,Orthopedics,1,Tuesday,8,Morning (8-12),59,43,9,4,3640.0
+C02,Lakeside Family Clinic,General Practice,1,Tuesday,8,Morning (8-12),277,220,36,7,5580.0
+C03,Westgate Specialty Center,General Practice,1,Tuesday,8,Morning (8-12),135,108,13,3,1760.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,1,Tuesday,8,Morning (8-12),62,43,9,2,2695.0
+C03,Westgate Specialty Center,Pediatrics,1,Tuesday,8,Morning (8-12),136,102,20,6,3900.0
+C04,Riverside Community Health,Dermatology,1,Tuesday,8,Morning (8-12),134,87,31,3,6970.0
+C04,Riverside Community Health,General Practice,1,Tuesday,8,Morning (8-12),129,101,24,3,3105.0
+C04,Riverside Community Health,Pediatrics,1,Tuesday,8,Morning (8-12),135,103,27,1,4480.0
+C01,Downtown Medical Center,Cardiology,1,Tuesday,9,Morning (8-12),133,97,18,2,6250.0
+C01,Downtown Medical Center,General Practice,1,Tuesday,9,Morning (8-12),65,49,12,1,1625.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,1,Tuesday,9,Morning (8-12),67,48,9,3,3120.0
+C01,Downtown Medical Center,Orthopedics,1,Tuesday,9,Morning (8-12),63,46,11,2,3640.0
+C02,Lakeside Family Clinic,General Practice,1,Tuesday,9,Morning (8-12),270,202,41,15,7380.0
+C03,Westgate Specialty Center,General Practice,1,Tuesday,9,Morning (8-12),67,46,15,0,1650.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,1,Tuesday,9,Morning (8-12),63,43,13,1,3430.0
+C03,Westgate Specialty Center,Pediatrics,1,Tuesday,9,Morning (8-12),71,53,12,2,2100.0
+C04,Riverside Community Health,Dermatology,1,Tuesday,9,Morning (8-12),68,52,13,0,2665.0
+C04,Riverside Community Health,General Practice,1,Tuesday,9,Morning (8-12),139,111,26,1,3105.0
+C04,Riverside Community Health,Pediatrics,1,Tuesday,9,Morning (8-12),140,102,28,5,5280.0
+C01,Downtown Medical Center,Cardiology,1,Tuesday,10,Morning (8-12),136,106,10,7,5290.0
+C01,Downtown Medical Center,General Practice,1,Tuesday,10,Morning (8-12),131,89,32,5,4625.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,1,Tuesday,10,Morning (8-12),65,47,9,2,2860.0
+C01,Downtown Medical Center,Orthopedics,1,Tuesday,10,Morning (8-12),62,43,12,2,3920.0
+C02,Lakeside Family Clinic,General Practice,1,Tuesday,10,Morning (8-12),275,214,41,9,6440.0
+C03,Westgate Specialty Center,General Practice,1,Tuesday,10,Morning (8-12),136,106,16,8,2640.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,1,Tuesday,10,Morning (8-12),58,38,10,3,3185.0
+C03,Westgate Specialty Center,Pediatrics,1,Tuesday,10,Morning (8-12),137,110,19,4,3450.0
+C04,Riverside Community Health,Dermatology,1,Tuesday,10,Morning (8-12),132,91,28,3,6355.0
+C04,Riverside Community Health,General Practice,1,Tuesday,10,Morning (8-12),138,104,28,2,3450.0
+C04,Riverside Community Health,Pediatrics,1,Tuesday,10,Morning (8-12),137,106,18,6,3840.0
+C01,Downtown Medical Center,Cardiology,1,Tuesday,11,Morning (8-12),130,97,14,3,5380.0
+C01,Downtown Medical Center,General Practice,1,Tuesday,11,Morning (8-12),67,48,12,3,1875.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,1,Tuesday,11,Morning (8-12),68,47,10,4,3640.0
+C01,Downtown Medical Center,Orthopedics,1,Tuesday,11,Morning (8-12),65,45,14,1,4200.0
+C02,Lakeside Family Clinic,General Practice,1,Tuesday,11,Morning (8-12),140,118,16,1,2240.0
+C03,Westgate Specialty Center,General Practice,1,Tuesday,11,Morning (8-12),68,46,18,2,2200.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,1,Tuesday,11,Morning (8-12),68,50,11,1,2940.0
+C03,Westgate Specialty Center,Pediatrics,1,Tuesday,11,Morning (8-12),71,53,14,1,2250.0
+C04,Riverside Community Health,Dermatology,1,Tuesday,11,Morning (8-12),67,47,14,3,3485.0
+C04,Riverside Community Health,General Practice,1,Tuesday,11,Morning (8-12),133,106,17,4,2415.0
+C04,Riverside Community Health,Pediatrics,1,Tuesday,11,Morning (8-12),140,94,31,5,5760.0
+C01,Downtown Medical Center,General Practice,1,Tuesday,12,Afternoon (12-16),137,108,16,6,2750.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,1,Tuesday,12,Afternoon (12-16),64,42,10,3,3380.0
+C01,Downtown Medical Center,Orthopedics,1,Tuesday,12,Afternoon (12-16),62,44,16,1,4760.0
+C02,Lakeside Family Clinic,General Practice,1,Tuesday,12,Afternoon (12-16),279,216,49,4,6920.0
+C03,Westgate Specialty Center,General Practice,1,Tuesday,12,Afternoon (12-16),140,108,25,4,3190.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,1,Tuesday,12,Afternoon (12-16),64,43,13,0,3185.0
+C03,Westgate Specialty Center,Pediatrics,1,Tuesday,12,Afternoon (12-16),137,114,16,2,2700.0
+C04,Riverside Community Health,Dermatology,1,Tuesday,12,Afternoon (12-16),125,92,19,4,4715.0
+C04,Riverside Community Health,General Practice,1,Tuesday,12,Afternoon (12-16),133,89,34,5,4485.0
+C04,Riverside Community Health,Pediatrics,1,Tuesday,12,Afternoon (12-16),138,115,15,4,3040.0
+C01,Downtown Medical Center,Cardiology,1,Tuesday,13,Afternoon (12-16),134,105,10,6,5090.0
+C01,Downtown Medical Center,General Practice,1,Tuesday,13,Afternoon (12-16),70,55,11,2,1625.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,1,Tuesday,13,Afternoon (12-16),66,41,19,1,5200.0
+C01,Downtown Medical Center,Orthopedics,1,Tuesday,13,Afternoon (12-16),66,46,8,4,3360.0
+C02,Lakeside Family Clinic,General Practice,1,Tuesday,13,Afternoon (12-16),282,228,40,7,6120.0
+C03,Westgate Specialty Center,General Practice,1,Tuesday,13,Afternoon (12-16),68,56,5,5,1100.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,1,Tuesday,13,Afternoon (12-16),69,48,17,2,4655.0
+C03,Westgate Specialty Center,Pediatrics,1,Tuesday,13,Afternoon (12-16),66,57,5,0,750.0
+C04,Riverside Community Health,Dermatology,1,Tuesday,13,Afternoon (12-16),62,40,12,3,3075.0
+C04,Riverside Community Health,General Practice,1,Tuesday,13,Afternoon (12-16),141,112,19,4,2645.0
+C04,Riverside Community Health,Pediatrics,1,Tuesday,13,Afternoon (12-16),136,90,31,6,5920.0
+C01,Downtown Medical Center,Cardiology,1,Tuesday,14,Afternoon (12-16),127,96,16,4,6250.0
+C01,Downtown Medical Center,General Practice,1,Tuesday,14,Afternoon (12-16),138,104,22,5,3375.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,1,Tuesday,14,Afternoon (12-16),68,45,6,2,2080.0
+C01,Downtown Medical Center,Orthopedics,1,Tuesday,14,Afternoon (12-16),63,43,11,3,3920.0
+C02,Lakeside Family Clinic,General Practice,1,Tuesday,14,Afternoon (12-16),137,104,26,2,3560.0
+C03,Westgate Specialty Center,General Practice,1,Tuesday,14,Afternoon (12-16),132,105,21,2,2530.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,1,Tuesday,14,Afternoon (12-16),65,51,4,1,1225.0
+C03,Westgate Specialty Center,Pediatrics,1,Tuesday,14,Afternoon (12-16),131,104,19,4,3450.0
+C04,Riverside Community Health,Dermatology,1,Tuesday,14,Afternoon (12-16),131,88,27,4,6355.0
+C04,Riverside Community Health,General Practice,1,Tuesday,14,Afternoon (12-16),136,100,24,7,3565.0
+C04,Riverside Community Health,Pediatrics,1,Tuesday,14,Afternoon (12-16),137,110,15,4,3040.0
+C01,Downtown Medical Center,Cardiology,1,Tuesday,15,Afternoon (12-16),135,105,13,7,6385.0
+C01,Downtown Medical Center,General Practice,1,Tuesday,15,Afternoon (12-16),70,54,9,3,1500.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,1,Tuesday,15,Afternoon (12-16),67,46,12,5,4420.0
+C01,Downtown Medical Center,Orthopedics,1,Tuesday,15,Afternoon (12-16),72,53,11,2,3640.0
+C02,Lakeside Family Clinic,General Practice,1,Tuesday,15,Afternoon (12-16),277,210,50,6,7280.0
+C03,Westgate Specialty Center,General Practice,1,Tuesday,15,Afternoon (12-16),65,46,11,3,1540.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,1,Tuesday,15,Afternoon (12-16),63,42,16,3,4655.0
+C03,Westgate Specialty Center,Pediatrics,1,Tuesday,15,Afternoon (12-16),67,52,9,3,1800.0
+C04,Riverside Community Health,Dermatology,1,Tuesday,15,Afternoon (12-16),62,37,17,1,3690.0
+C01,Downtown Medical Center,Cardiology,1,Tuesday,16,Late Afternoon (16+),131,104,14,6,6205.0
+C01,Downtown Medical Center,General Practice,1,Tuesday,16,Late Afternoon (16+),136,97,29,6,4375.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,1,Tuesday,16,Late Afternoon (16+),61,44,13,1,3640.0
+C01,Downtown Medical Center,Orthopedics,1,Tuesday,16,Late Afternoon (16+),62,45,11,3,3920.0
+C03,Westgate Specialty Center,General Practice,1,Tuesday,16,Late Afternoon (16+),135,110,19,3,2420.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,1,Tuesday,16,Late Afternoon (16+),63,43,11,4,3675.0
+C03,Westgate Specialty Center,Pediatrics,1,Tuesday,16,Late Afternoon (16+),135,105,22,5,4050.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,1,Tuesday,17,Late Afternoon (16+),65,47,12,2,3640.0
+C01,Downtown Medical Center,Orthopedics,1,Tuesday,17,Late Afternoon (16+),61,40,14,3,4760.0
+C03,Westgate Specialty Center,Obstetrics & Gynecology,1,Tuesday,17,Late Afternoon (16+),64,47,13,3,3920.0
+C01,Downtown Medical Center,General Practice,2,Wednesday,8,Morning (8-12),273,217,41,8,6700.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,2,Wednesday,8,Morning (8-12),62,43,14,2,3360.0
+C01,Downtown Medical Center,Orthopedics,2,Wednesday,8,Morning (8-12),59,45,10,1,3080.0
+C02,Lakeside Family Clinic,Cardiology,2,Wednesday,8,Morning (8-12),66,55,6,2,2520.0
+C02,Lakeside Family Clinic,Dermatology,2,Wednesday,8,Morning (8-12),132,89,23,7,5700.0
+C02,Lakeside Family Clinic,General Practice,2,Wednesday,8,Morning (8-12),269,219,31,11,5420.0
+C02,Lakeside Family Clinic,Orthopedics,2,Wednesday,8,Morning (8-12),123,90,17,3,5500.0
+C02,Lakeside Family Clinic,Pediatrics,2,Wednesday,8,Morning (8-12),135,108,20,2,3300.0
+C03,Westgate Specialty Center,Dermatology,2,Wednesday,8,Morning (8-12),130,88,28,3,7130.0
+C03,Westgate Specialty Center,General Practice,2,Wednesday,8,Morning (8-12),134,111,17,3,2200.0
+C03,Westgate Specialty Center,Pediatrics,2,Wednesday,8,Morning (8-12),138,111,23,2,3750.0
+C04,Riverside Community Health,Dermatology,2,Wednesday,8,Morning (8-12),140,84,32,4,7380.0
+C01,Downtown Medical Center,General Practice,2,Wednesday,9,Morning (8-12),138,111,18,1,2600.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,2,Wednesday,9,Morning (8-12),61,52,4,2,1260.0
+C01,Downtown Medical Center,Orthopedics,2,Wednesday,9,Morning (8-12),72,53,10,4,3920.0
+C02,Lakeside Family Clinic,Cardiology,2,Wednesday,9,Morning (8-12),63,54,5,0,1575.0
+C02,Lakeside Family Clinic,Dermatology,2,Wednesday,9,Morning (8-12),62,43,10,2,2280.0
+C02,Lakeside Family Clinic,General Practice,2,Wednesday,9,Morning (8-12),268,202,46,9,7140.0
+C02,Lakeside Family Clinic,Orthopedics,2,Wednesday,9,Morning (8-12),65,47,12,3,4125.0
+C02,Lakeside Family Clinic,Pediatrics,2,Wednesday,9,Morning (8-12),132,98,21,5,3900.0
+C03,Westgate Specialty Center,Dermatology,2,Wednesday,9,Morning (8-12),69,47,10,3,2990.0
+C03,Westgate Specialty Center,General Practice,2,Wednesday,9,Morning (8-12),67,49,12,3,1650.0
+C03,Westgate Specialty Center,Pediatrics,2,Wednesday,9,Morning (8-12),70,58,9,0,1350.0
+C04,Riverside Community Health,Dermatology,2,Wednesday,9,Morning (8-12),67,47,15,0,3075.0
+C01,Downtown Medical Center,General Practice,2,Wednesday,10,Morning (8-12),266,215,35,9,6025.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,2,Wednesday,10,Morning (8-12),65,50,6,5,2310.0
+C01,Downtown Medical Center,Orthopedics,2,Wednesday,10,Morning (8-12),67,46,15,2,4760.0
+C02,Lakeside Family Clinic,Cardiology,2,Wednesday,10,Morning (8-12),68,48,10,5,4725.0
+C02,Lakeside Family Clinic,Dermatology,2,Wednesday,10,Morning (8-12),68,52,11,1,2280.0
+C02,Lakeside Family Clinic,General Practice,2,Wednesday,10,Morning (8-12),268,216,30,11,5260.0
+C02,Lakeside Family Clinic,Orthopedics,2,Wednesday,10,Morning (8-12),63,43,12,3,4125.0
+C02,Lakeside Family Clinic,Pediatrics,2,Wednesday,10,Morning (8-12),133,107,17,2,2850.0
+C03,Westgate Specialty Center,Dermatology,2,Wednesday,10,Morning (8-12),66,42,13,5,4140.0
+C03,Westgate Specialty Center,General Practice,2,Wednesday,10,Morning (8-12),135,108,16,2,1980.0
+C03,Westgate Specialty Center,Pediatrics,2,Wednesday,10,Morning (8-12),131,102,22,2,3600.0
+C04,Riverside Community Health,Dermatology,2,Wednesday,10,Morning (8-12),119,87,22,2,4920.0
+C01,Downtown Medical Center,General Practice,2,Wednesday,11,Morning (8-12),133,108,12,6,2500.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,2,Wednesday,11,Morning (8-12),66,44,12,4,3360.0
+C01,Downtown Medical Center,Orthopedics,2,Wednesday,11,Morning (8-12),66,52,6,1,1960.0
+C02,Lakeside Family Clinic,Cardiology,2,Wednesday,11,Morning (8-12),68,54,6,1,2205.0
+C02,Lakeside Family Clinic,Dermatology,2,Wednesday,11,Morning (8-12),126,86,29,5,6460.0
+C02,Lakeside Family Clinic,General Practice,2,Wednesday,11,Morning (8-12),138,115,15,3,2360.0
+C02,Lakeside Family Clinic,Orthopedics,2,Wednesday,11,Morning (8-12),63,49,8,5,3575.0
+C02,Lakeside Family Clinic,Pediatrics,2,Wednesday,11,Morning (8-12),68,53,10,4,2100.0
+C03,Westgate Specialty Center,Dermatology,2,Wednesday,11,Morning (8-12),66,44,16,0,3680.0
+C03,Westgate Specialty Center,General Practice,2,Wednesday,11,Morning (8-12),67,55,8,1,990.0
+C03,Westgate Specialty Center,Pediatrics,2,Wednesday,11,Morning (8-12),67,52,11,1,1800.0
+C04,Riverside Community Health,Dermatology,2,Wednesday,11,Morning (8-12),64,39,15,2,3485.0
+C01,Downtown Medical Center,General Practice,2,Wednesday,12,Afternoon (12-16),272,209,44,11,7575.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,2,Wednesday,12,Afternoon (12-16),65,47,11,3,2940.0
+C01,Downtown Medical Center,Orthopedics,2,Wednesday,12,Afternoon (12-16),69,54,9,1,2800.0
+C02,Lakeside Family Clinic,Cardiology,2,Wednesday,12,Afternoon (12-16),70,55,9,2,3465.0
+C02,Lakeside Family Clinic,Dermatology,2,Wednesday,12,Afternoon (12-16),69,44,17,2,3610.0
+C02,Lakeside Family Clinic,General Practice,2,Wednesday,12,Afternoon (12-16),272,218,39,6,5960.0
+C02,Lakeside Family Clinic,Orthopedics,2,Wednesday,12,Afternoon (12-16),65,46,13,1,3850.0
+C02,Lakeside Family Clinic,Pediatrics,2,Wednesday,12,Afternoon (12-16),136,107,16,6,3300.0
+C03,Westgate Specialty Center,Dermatology,2,Wednesday,12,Afternoon (12-16),65,49,11,3,3220.0
+C03,Westgate Specialty Center,General Practice,2,Wednesday,12,Afternoon (12-16),130,102,16,4,2200.0
+C03,Westgate Specialty Center,Pediatrics,2,Wednesday,12,Afternoon (12-16),140,105,24,4,4200.0
+C04,Riverside Community Health,Dermatology,2,Wednesday,12,Afternoon (12-16),136,103,23,1,4920.0
+C01,Downtown Medical Center,General Practice,2,Wednesday,13,Afternoon (12-16),137,113,16,5,2825.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,2,Wednesday,13,Afternoon (12-16),66,55,6,4,2100.0
+C01,Downtown Medical Center,Orthopedics,2,Wednesday,13,Afternoon (12-16),65,47,10,2,3360.0
+C02,Lakeside Family Clinic,Cardiology,2,Wednesday,13,Afternoon (12-16),66,49,5,2,2205.0
+C02,Lakeside Family Clinic,Dermatology,2,Wednesday,13,Afternoon (12-16),69,54,6,3,1710.0
+C02,Lakeside Family Clinic,General Practice,2,Wednesday,13,Afternoon (12-16),268,211,43,3,5940.0
+C02,Lakeside Family Clinic,Orthopedics,2,Wednesday,13,Afternoon (12-16),129,89,24,6,8250.0
+C02,Lakeside Family Clinic,Pediatrics,2,Wednesday,13,Afternoon (12-16),131,109,18,3,3150.0
+C03,Westgate Specialty Center,Dermatology,2,Wednesday,13,Afternoon (12-16),126,80,25,5,6900.0
+C03,Westgate Specialty Center,General Practice,2,Wednesday,13,Afternoon (12-16),72,63,5,3,880.0
+C03,Westgate Specialty Center,Pediatrics,2,Wednesday,13,Afternoon (12-16),70,55,8,5,1950.0
+C04,Riverside Community Health,Dermatology,2,Wednesday,13,Afternoon (12-16),65,44,15,1,3280.0
+C01,Downtown Medical Center,General Practice,2,Wednesday,14,Afternoon (12-16),266,204,42,10,7300.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,2,Wednesday,14,Afternoon (12-16),66,48,9,3,2520.0
+C01,Downtown Medical Center,Orthopedics,2,Wednesday,14,Afternoon (12-16),67,47,11,1,3360.0
+C02,Lakeside Family Clinic,Cardiology,2,Wednesday,14,Afternoon (12-16),65,48,7,0,2205.0
+C02,Lakeside Family Clinic,Dermatology,2,Wednesday,14,Afternoon (12-16),136,104,18,4,4180.0
+C02,Lakeside Family Clinic,General Practice,2,Wednesday,14,Afternoon (12-16),137,101,25,4,3820.0
+C02,Lakeside Family Clinic,Orthopedics,2,Wednesday,14,Afternoon (12-16),66,55,7,3,2750.0
+C02,Lakeside Family Clinic,Pediatrics,2,Wednesday,14,Afternoon (12-16),66,52,5,5,1500.0
+C03,Westgate Specialty Center,Dermatology,2,Wednesday,14,Afternoon (12-16),68,46,14,3,3910.0
+C03,Westgate Specialty Center,General Practice,2,Wednesday,14,Afternoon (12-16),131,99,25,5,3300.0
+C03,Westgate Specialty Center,Pediatrics,2,Wednesday,14,Afternoon (12-16),137,107,22,6,4200.0
+C04,Riverside Community Health,Dermatology,2,Wednesday,14,Afternoon (12-16),137,85,35,3,7790.0
+C01,Downtown Medical Center,General Practice,2,Wednesday,15,Afternoon (12-16),131,105,15,5,2800.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,2,Wednesday,15,Afternoon (12-16),69,48,15,3,3780.0
+C01,Downtown Medical Center,Orthopedics,2,Wednesday,15,Afternoon (12-16),63,51,7,3,2800.0
+C02,Lakeside Family Clinic,Cardiology,2,Wednesday,15,Afternoon (12-16),59,40,8,4,3780.0
+C02,Lakeside Family Clinic,Dermatology,2,Wednesday,15,Afternoon (12-16),61,37,20,0,3800.0
+C02,Lakeside Family Clinic,General Practice,2,Wednesday,15,Afternoon (12-16),273,211,37,8,5960.0
+C02,Lakeside Family Clinic,Orthopedics,2,Wednesday,15,Afternoon (12-16),67,49,10,3,3575.0
+C02,Lakeside Family Clinic,Pediatrics,2,Wednesday,15,Afternoon (12-16),129,102,18,5,3450.0
+C03,Westgate Specialty Center,Dermatology,2,Wednesday,15,Afternoon (12-16),58,37,13,2,3450.0
+C03,Westgate Specialty Center,General Practice,2,Wednesday,15,Afternoon (12-16),70,61,6,2,880.0
+C03,Westgate Specialty Center,Pediatrics,2,Wednesday,15,Afternoon (12-16),65,52,8,3,1650.0
+C04,Riverside Community Health,Dermatology,2,Wednesday,15,Afternoon (12-16),65,46,13,2,3075.0
+C01,Downtown Medical Center,General Practice,2,Wednesday,16,Late Afternoon (16+),277,224,36,5,5650.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,2,Wednesday,16,Late Afternoon (16+),67,47,14,0,2940.0
+C01,Downtown Medical Center,Orthopedics,2,Wednesday,16,Late Afternoon (16+),61,45,6,3,2520.0
+C02,Lakeside Family Clinic,Dermatology,2,Wednesday,16,Late Afternoon (16+),64,37,14,3,3230.0
+C03,Westgate Specialty Center,Dermatology,2,Wednesday,16,Late Afternoon (16+),70,49,16,2,4140.0
+C03,Westgate Specialty Center,General Practice,2,Wednesday,16,Late Afternoon (16+),140,111,24,2,2860.0
+C03,Westgate Specialty Center,Pediatrics,2,Wednesday,16,Late Afternoon (16+),138,117,14,0,2100.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,2,Wednesday,17,Late Afternoon (16+),60,44,8,2,2100.0
+C01,Downtown Medical Center,Orthopedics,2,Wednesday,17,Late Afternoon (16+),68,53,6,1,1960.0
+C03,Westgate Specialty Center,Dermatology,2,Wednesday,17,Late Afternoon (16+),63,43,12,2,3220.0
+C01,Downtown Medical Center,Cardiology,3,Thursday,8,Morning (8-12),124,95,10,8,5535.0
+C01,Downtown Medical Center,Dermatology,3,Thursday,8,Morning (8-12),125,79,34,3,8510.0
+C01,Downtown Medical Center,General Practice,3,Thursday,8,Morning (8-12),242,185,33,13,6325.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,3,Thursday,8,Morning (8-12),122,83,24,6,7000.0
+C01,Downtown Medical Center,Pediatrics,3,Thursday,8,Morning (8-12),130,108,16,4,2600.0
+C02,Lakeside Family Clinic,Pediatrics,3,Thursday,8,Morning (8-12),129,93,28,3,4650.0
+C03,Westgate Specialty Center,Cardiology,3,Thursday,8,Morning (8-12),66,45,8,1,2790.0
+C03,Westgate Specialty Center,General Practice,3,Thursday,8,Morning (8-12),128,95,24,2,2860.0
+C03,Westgate Specialty Center,Orthopedics,3,Thursday,8,Morning (8-12),62,47,11,3,3780.0
+C04,Riverside Community Health,General Practice,3,Thursday,8,Morning (8-12),124,87,24,2,2990.0
+C04,Riverside Community Health,Pediatrics,3,Thursday,8,Morning (8-12),124,92,26,3,4640.0
+C01,Downtown Medical Center,Cardiology,3,Thursday,9,Morning (8-12),129,100,15,4,5870.0
+C01,Downtown Medical Center,Dermatology,3,Thursday,9,Morning (8-12),59,42,10,2,2760.0
+C01,Downtown Medical Center,General Practice,3,Thursday,9,Morning (8-12),129,102,23,3,3625.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,3,Thursday,9,Morning (8-12),122,94,15,7,5070.0
+C01,Downtown Medical Center,Pediatrics,3,Thursday,9,Morning (8-12),65,50,12,2,1820.0
+C02,Lakeside Family Clinic,Pediatrics,3,Thursday,9,Morning (8-12),123,99,16,2,2700.0
+C03,Westgate Specialty Center,Cardiology,3,Thursday,9,Morning (8-12),60,43,5,1,1860.0
+C03,Westgate Specialty Center,General Practice,3,Thursday,9,Morning (8-12),61,48,7,2,990.0
+C03,Westgate Specialty Center,Orthopedics,3,Thursday,9,Morning (8-12),63,45,12,1,3510.0
+C04,Riverside Community Health,General Practice,3,Thursday,9,Morning (8-12),122,90,20,8,3220.0
+C04,Riverside Community Health,Pediatrics,3,Thursday,9,Morning (8-12),125,102,17,4,3360.0
+C01,Downtown Medical Center,Cardiology,3,Thursday,10,Morning (8-12),127,104,10,4,4420.0
+C01,Downtown Medical Center,Dermatology,3,Thursday,10,Morning (8-12),63,45,12,1,2990.0
+C01,Downtown Medical Center,General Practice,3,Thursday,10,Morning (8-12),248,193,36,9,5975.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,3,Thursday,10,Morning (8-12),128,88,19,4,5480.0
+C01,Downtown Medical Center,Pediatrics,3,Thursday,10,Morning (8-12),125,92,24,4,3640.0
+C02,Lakeside Family Clinic,Pediatrics,3,Thursday,10,Morning (8-12),123,101,18,2,3000.0
+C03,Westgate Specialty Center,Cardiology,3,Thursday,10,Morning (8-12),63,54,5,1,1860.0
+C03,Westgate Specialty Center,General Practice,3,Thursday,10,Morning (8-12),126,100,19,2,2310.0
+C03,Westgate Specialty Center,Orthopedics,3,Thursday,10,Morning (8-12),56,45,8,1,2430.0
+C04,Riverside Community Health,General Practice,3,Thursday,10,Morning (8-12),128,98,22,5,3105.0
+C04,Riverside Community Health,Pediatrics,3,Thursday,10,Morning (8-12),116,87,24,3,4320.0
+C01,Downtown Medical Center,Cardiology,3,Thursday,11,Morning (8-12),135,110,14,3,5245.0
+C01,Downtown Medical Center,Dermatology,3,Thursday,11,Morning (8-12),62,45,3,4,1610.0
+C01,Downtown Medical Center,General Practice,3,Thursday,11,Morning (8-12),126,101,21,2,3100.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,3,Thursday,11,Morning (8-12),119,80,23,2,5950.0
+C01,Downtown Medical Center,Pediatrics,3,Thursday,11,Morning (8-12),64,40,16,6,2860.0
+C02,Lakeside Family Clinic,Pediatrics,3,Thursday,11,Morning (8-12),65,51,12,0,1800.0
+C03,Westgate Specialty Center,Cardiology,3,Thursday,11,Morning (8-12),63,49,6,1,2170.0
+C03,Westgate Specialty Center,General Practice,3,Thursday,11,Morning (8-12),61,48,7,3,1100.0
+C03,Westgate Specialty Center,Orthopedics,3,Thursday,11,Morning (8-12),62,49,9,0,2430.0
+C04,Riverside Community Health,General Practice,3,Thursday,11,Morning (8-12),128,101,19,2,2415.0
+C04,Riverside Community Health,Pediatrics,3,Thursday,11,Morning (8-12),128,98,20,6,4160.0
+C01,Downtown Medical Center,Dermatology,3,Thursday,12,Afternoon (12-16),58,37,14,4,4140.0
+C01,Downtown Medical Center,General Practice,3,Thursday,12,Afternoon (12-16),249,186,41,13,7375.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,3,Thursday,12,Afternoon (12-16),118,74,30,6,8160.0
+C01,Downtown Medical Center,Pediatrics,3,Thursday,12,Afternoon (12-16),124,92,20,7,3510.0
+C02,Lakeside Family Clinic,Pediatrics,3,Thursday,12,Afternoon (12-16),120,93,21,2,3450.0
+C03,Westgate Specialty Center,General Practice,3,Thursday,12,Afternoon (12-16),125,103,17,2,2090.0
+C03,Westgate Specialty Center,Orthopedics,3,Thursday,12,Afternoon (12-16),63,45,14,2,4320.0
+C04,Riverside Community Health,General Practice,3,Thursday,12,Afternoon (12-16),117,92,17,5,2530.0
+C04,Riverside Community Health,Pediatrics,3,Thursday,12,Afternoon (12-16),132,101,23,0,3680.0
+C01,Downtown Medical Center,Cardiology,3,Thursday,13,Afternoon (12-16),121,101,9,3,3705.0
+C01,Downtown Medical Center,Dermatology,3,Thursday,13,Afternoon (12-16),124,87,22,5,6210.0
+C01,Downtown Medical Center,General Practice,3,Thursday,13,Afternoon (12-16),130,102,23,3,3500.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,3,Thursday,13,Afternoon (12-16),126,85,22,9,7360.0
+C01,Downtown Medical Center,Pediatrics,3,Thursday,13,Afternoon (12-16),65,51,12,1,1690.0
+C02,Lakeside Family Clinic,Pediatrics,3,Thursday,13,Afternoon (12-16),124,107,7,6,1950.0
+C03,Westgate Specialty Center,Cardiology,3,Thursday,13,Afternoon (12-16),62,47,5,2,2170.0
+C03,Westgate Specialty Center,General Practice,3,Thursday,13,Afternoon (12-16),62,48,9,2,1210.0
+C03,Westgate Specialty Center,Orthopedics,3,Thursday,13,Afternoon (12-16),61,47,7,1,2160.0
+C04,Riverside Community Health,General Practice,3,Thursday,13,Afternoon (12-16),127,99,20,5,2875.0
+C04,Riverside Community Health,Pediatrics,3,Thursday,13,Afternoon (12-16),124,93,21,3,3840.0
+C01,Downtown Medical Center,Cardiology,3,Thursday,14,Afternoon (12-16),128,94,17,1,5715.0
+C01,Downtown Medical Center,Dermatology,3,Thursday,14,Afternoon (12-16),63,46,11,3,3220.0
+C01,Downtown Medical Center,General Practice,3,Thursday,14,Afternoon (12-16),246,184,43,10,7325.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,3,Thursday,14,Afternoon (12-16),123,83,24,3,6220.0
+C01,Downtown Medical Center,Pediatrics,3,Thursday,14,Afternoon (12-16),124,92,20,5,3250.0
+C02,Lakeside Family Clinic,Pediatrics,3,Thursday,14,Afternoon (12-16),64,51,7,2,1350.0
+C03,Westgate Specialty Center,Cardiology,3,Thursday,14,Afternoon (12-16),65,49,5,3,2480.0
+C03,Westgate Specialty Center,General Practice,3,Thursday,14,Afternoon (12-16),131,104,20,4,2640.0
+C03,Westgate Specialty Center,Orthopedics,3,Thursday,14,Afternoon (12-16),65,52,8,1,2430.0
+C04,Riverside Community Health,General Practice,3,Thursday,14,Afternoon (12-16),125,103,16,0,1840.0
+C04,Riverside Community Health,Pediatrics,3,Thursday,14,Afternoon (12-16),125,100,20,2,3520.0
+C01,Downtown Medical Center,Cardiology,3,Thursday,15,Afternoon (12-16),126,90,23,3,8305.0
+C01,Downtown Medical Center,Dermatology,3,Thursday,15,Afternoon (12-16),59,42,9,3,2760.0
+C01,Downtown Medical Center,General Practice,3,Thursday,15,Afternoon (12-16),124,92,22,3,3425.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,3,Thursday,15,Afternoon (12-16),119,88,20,3,5480.0
+C01,Downtown Medical Center,Pediatrics,3,Thursday,15,Afternoon (12-16),63,49,5,5,1300.0
+C02,Lakeside Family Clinic,Pediatrics,3,Thursday,15,Afternoon (12-16),131,105,18,5,3450.0
+C03,Westgate Specialty Center,Cardiology,3,Thursday,15,Afternoon (12-16),61,42,10,0,3100.0
+C03,Westgate Specialty Center,General Practice,3,Thursday,15,Afternoon (12-16),66,52,11,1,1320.0
+C03,Westgate Specialty Center,Orthopedics,3,Thursday,15,Afternoon (12-16),56,50,6,0,1620.0
+C01,Downtown Medical Center,Cardiology,3,Thursday,16,Late Afternoon (16+),129,94,19,4,7300.0
+C01,Downtown Medical Center,Dermatology,3,Thursday,16,Late Afternoon (16+),61,37,17,1,4140.0
+C01,Downtown Medical Center,General Practice,3,Thursday,16,Late Afternoon (16+),238,182,30,12,5750.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,3,Thursday,16,Late Afternoon (16+),122,87,19,5,5640.0
+C01,Downtown Medical Center,Pediatrics,3,Thursday,16,Late Afternoon (16+),121,97,18,2,2600.0
+C03,Westgate Specialty Center,Cardiology,3,Thursday,16,Late Afternoon (16+),64,51,5,3,2480.0
+C03,Westgate Specialty Center,General Practice,3,Thursday,16,Late Afternoon (16+),128,98,17,2,2090.0
+C03,Westgate Specialty Center,Orthopedics,3,Thursday,16,Late Afternoon (16+),60,46,8,1,2430.0
+C01,Downtown Medical Center,Dermatology,3,Thursday,17,Late Afternoon (16+),61,45,11,1,2760.0
+C01,Downtown Medical Center,Obstetrics & Gynecology,3,Thursday,17,Late Afternoon (16+),124,86,26,1,6420.0
+C03,Westgate Specialty Center,Orthopedics,3,Thursday,17,Late Afternoon (16+),61,47,9,1,2700.0
+C01,Downtown Medical Center,General Practice,4,Friday,8,Morning (8-12),238,182,38,7,6100.0
+C01,Downtown Medical Center,Orthopedics,4,Friday,8,Morning (8-12),53,37,10,3,3380.0
+C01,Downtown Medical Center,Pediatrics,4,Friday,8,Morning (8-12),117,89,21,0,2730.0
+C02,Lakeside Family Clinic,Dermatology,4,Friday,8,Morning (8-12),124,92,19,4,4370.0
+C02,Lakeside Family Clinic,General Practice,4,Friday,8,Morning (8-12),253,187,47,5,6740.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,4,Friday,8,Morning (8-12),115,76,27,2,6815.0
+C03,Westgate Specialty Center,Dermatology,4,Friday,8,Morning (8-12),114,71,28,5,7590.0
+C03,Westgate Specialty Center,Pediatrics,4,Friday,8,Morning (8-12),126,89,21,6,4050.0
+C04,Riverside Community Health,General Practice,4,Friday,8,Morning (8-12),130,103,20,3,2645.0
+C04,Riverside Community Health,Pediatrics,4,Friday,8,Morning (8-12),126,99,15,4,3040.0
+C01,Downtown Medical Center,General Practice,4,Friday,9,Morning (8-12),123,90,27,3,4125.0
+C01,Downtown Medical Center,Orthopedics,4,Friday,9,Morning (8-12),61,47,7,3,2600.0
+C01,Downtown Medical Center,Pediatrics,4,Friday,9,Morning (8-12),58,47,10,0,1300.0
+C02,Lakeside Family Clinic,Dermatology,4,Friday,9,Morning (8-12),56,35,16,1,3230.0
+C02,Lakeside Family Clinic,General Practice,4,Friday,9,Morning (8-12),247,189,39,7,5920.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,4,Friday,9,Morning (8-12),52,34,11,2,3055.0
+C03,Westgate Specialty Center,Dermatology,4,Friday,9,Morning (8-12),56,40,8,1,2070.0
+C03,Westgate Specialty Center,Pediatrics,4,Friday,9,Morning (8-12),64,47,13,3,2400.0
+C04,Riverside Community Health,General Practice,4,Friday,9,Morning (8-12),130,99,22,4,2990.0
+C04,Riverside Community Health,Pediatrics,4,Friday,9,Morning (8-12),115,92,13,4,2720.0
+C01,Downtown Medical Center,General Practice,4,Friday,10,Morning (8-12),241,178,47,5,7075.0
+C01,Downtown Medical Center,Orthopedics,4,Friday,10,Morning (8-12),57,43,11,0,2860.0
+C01,Downtown Medical Center,Pediatrics,4,Friday,10,Morning (8-12),120,88,21,6,3510.0
+C02,Lakeside Family Clinic,Dermatology,4,Friday,10,Morning (8-12),56,37,10,3,2470.0
+C02,Lakeside Family Clinic,General Practice,4,Friday,10,Morning (8-12),242,172,51,12,8080.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,4,Friday,10,Morning (8-12),57,38,10,2,2820.0
+C03,Westgate Specialty Center,Dermatology,4,Friday,10,Morning (8-12),62,38,12,2,3220.0
+C03,Westgate Specialty Center,Pediatrics,4,Friday,10,Morning (8-12),131,102,15,4,2850.0
+C04,Riverside Community Health,General Practice,4,Friday,10,Morning (8-12),121,97,18,2,2300.0
+C04,Riverside Community Health,Pediatrics,4,Friday,10,Morning (8-12),119,88,23,1,3840.0
+C01,Downtown Medical Center,General Practice,4,Friday,11,Morning (8-12),127,107,17,1,2550.0
+C01,Downtown Medical Center,Orthopedics,4,Friday,11,Morning (8-12),61,49,5,2,1820.0
+C01,Downtown Medical Center,Pediatrics,4,Friday,11,Morning (8-12),61,48,10,2,1560.0
+C02,Lakeside Family Clinic,Dermatology,4,Friday,11,Morning (8-12),123,91,17,7,4560.0
+C02,Lakeside Family Clinic,General Practice,4,Friday,11,Morning (8-12),124,91,18,7,3280.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,4,Friday,11,Morning (8-12),61,39,10,3,3055.0
+C03,Westgate Specialty Center,Dermatology,4,Friday,11,Morning (8-12),61,42,16,0,3680.0
+C03,Westgate Specialty Center,Pediatrics,4,Friday,11,Morning (8-12),66,50,12,3,2250.0
+C04,Riverside Community Health,General Practice,4,Friday,11,Morning (8-12),116,89,13,5,2070.0
+C04,Riverside Community Health,Pediatrics,4,Friday,11,Morning (8-12),125,89,20,8,4480.0
+C01,Downtown Medical Center,General Practice,4,Friday,12,Afternoon (12-16),244,188,40,8,6575.0
+C01,Downtown Medical Center,Orthopedics,4,Friday,12,Afternoon (12-16),60,44,8,2,2600.0
+C01,Downtown Medical Center,Pediatrics,4,Friday,12,Afternoon (12-16),123,97,18,2,2600.0
+C02,Lakeside Family Clinic,Dermatology,4,Friday,12,Afternoon (12-16),60,32,19,1,3800.0
+C02,Lakeside Family Clinic,General Practice,4,Friday,12,Afternoon (12-16),250,174,61,8,9040.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,4,Friday,12,Afternoon (12-16),62,38,18,4,5170.0
+C03,Westgate Specialty Center,Dermatology,4,Friday,12,Afternoon (12-16),62,36,21,1,5060.0
+C03,Westgate Specialty Center,Pediatrics,4,Friday,12,Afternoon (12-16),123,94,22,2,3600.0
+C04,Riverside Community Health,General Practice,4,Friday,12,Afternoon (12-16),118,85,25,5,3450.0
+C04,Riverside Community Health,Pediatrics,4,Friday,12,Afternoon (12-16),125,93,29,1,4800.0
+C01,Downtown Medical Center,General Practice,4,Friday,13,Afternoon (12-16),125,90,22,3,3500.0
+C01,Downtown Medical Center,Orthopedics,4,Friday,13,Afternoon (12-16),56,38,11,1,3120.0
+C01,Downtown Medical Center,Pediatrics,4,Friday,13,Afternoon (12-16),61,46,8,4,1560.0
+C02,Lakeside Family Clinic,Dermatology,4,Friday,13,Afternoon (12-16),62,42,13,1,2660.0
+C02,Lakeside Family Clinic,General Practice,4,Friday,13,Afternoon (12-16),242,164,59,9,9020.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,4,Friday,13,Afternoon (12-16),122,71,36,1,8695.0
+C03,Westgate Specialty Center,Dermatology,4,Friday,13,Afternoon (12-16),121,64,35,4,8970.0
+C03,Westgate Specialty Center,Pediatrics,4,Friday,13,Afternoon (12-16),61,43,16,1,2550.0
+C04,Riverside Community Health,General Practice,4,Friday,13,Afternoon (12-16),120,89,27,1,3220.0
+C04,Riverside Community Health,Pediatrics,4,Friday,13,Afternoon (12-16),123,87,26,3,4640.0
+C01,Downtown Medical Center,General Practice,4,Friday,14,Afternoon (12-16),244,173,54,10,8800.0
+C01,Downtown Medical Center,Orthopedics,4,Friday,14,Afternoon (12-16),63,45,14,0,3640.0
+C01,Downtown Medical Center,Pediatrics,4,Friday,14,Afternoon (12-16),120,82,26,5,4030.0
+C02,Lakeside Family Clinic,Dermatology,4,Friday,14,Afternoon (12-16),120,70,41,4,8550.0
+C02,Lakeside Family Clinic,General Practice,4,Friday,14,Afternoon (12-16),121,79,36,3,5120.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,4,Friday,14,Afternoon (12-16),55,36,16,1,3995.0
+C03,Westgate Specialty Center,Dermatology,4,Friday,14,Afternoon (12-16),54,33,14,2,3680.0
+C03,Westgate Specialty Center,Pediatrics,4,Friday,14,Afternoon (12-16),122,93,22,4,3900.0
+C04,Riverside Community Health,General Practice,4,Friday,14,Afternoon (12-16),125,90,26,4,3450.0
+C04,Riverside Community Health,Pediatrics,4,Friday,14,Afternoon (12-16),125,84,34,4,6080.0
+C01,Downtown Medical Center,General Practice,4,Friday,15,Afternoon (12-16),122,79,37,5,5725.0
+C01,Downtown Medical Center,Orthopedics,4,Friday,15,Afternoon (12-16),61,42,11,4,3900.0
+C01,Downtown Medical Center,Pediatrics,4,Friday,15,Afternoon (12-16),63,45,14,3,2210.0
+C02,Lakeside Family Clinic,Dermatology,4,Friday,15,Afternoon (12-16),57,35,15,3,3420.0
+C02,Lakeside Family Clinic,General Practice,4,Friday,15,Afternoon (12-16),245,182,50,5,7080.0
+C02,Lakeside Family Clinic,Obstetrics & Gynecology,4,Friday,15,Afternoon (12-16),54,33,17,0,3995.0
+C03,Westgate Specialty Center,Dermatology,4,Friday,15,Afternoon (12-16),65,41,16,1,3910.0
+C03,Westgate Specialty Center,Pediatrics,4,Friday,15,Afternoon (12-16),66,44,20,1,3150.0
+C01,Downtown Medical Center,General Practice,4,Friday,16,Late Afternoon (16+),243,179,49,5,7550.0
+C01,Downtown Medical Center,Orthopedics,4,Friday,16,Late Afternoon (16+),53,36,11,1,3120.0
+C01,Downtown Medical Center,Pediatrics,4,Friday,16,Late Afternoon (16+),125,80,35,3,4940.0
+C02,Lakeside Family Clinic,Dermatology,4,Friday,16,Late Afternoon (16+),59,35,14,4,3420.0
+C03,Westgate Specialty Center,Dermatology,4,Friday,16,Late Afternoon (16+),57,30,19,2,4830.0
+C03,Westgate Specialty Center,Pediatrics,4,Friday,16,Late Afternoon (16+),128,93,24,8,4800.0
+C01,Downtown Medical Center,Orthopedics,4,Friday,17,Late Afternoon (16+),62,44,13,3,4160.0
+C03,Westgate Specialty Center,Dermatology,4,Friday,17,Late Afternoon (16+),60,29,22,4,5980.0

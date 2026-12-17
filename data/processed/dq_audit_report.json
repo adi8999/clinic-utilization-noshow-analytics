@@ -1,0 +1,148 @@
+{
+  "snapshot_date": "2026-11-30",
+  "tables": {
+    "clinics": {
+      "exact_duplicates_removed": 0,
+      "normalised_duplicates_removed": 0,
+      "conflicting_duplicates_quarantined": 0,
+      "raw_rows": 4,
+      "final_rows": 4
+    },
+    "doctors": {
+      "exact_duplicates_removed": 0,
+      "normalised_duplicates_removed": 0,
+      "conflicting_duplicates_quarantined": 0,
+      "raw_rows": 26,
+      "final_rows": 26
+    },
+    "patients": {
+      "exact_duplicates_removed": 80,
+      "normalised_duplicates_removed": 0,
+      "conflicting_duplicates_quarantined": 0,
+      "raw_rows": 16080,
+      "final_rows": 16000
+    },
+    "appointments": {
+      "exact_duplicates_removed": 968,
+      "normalised_duplicates_removed": 393,
+      "conflicting_duplicates_quarantined": 0,
+      "raw_rows": 55813,
+      "final_rows": 54235
+    },
+    "billing": {
+      "exact_duplicates_removed": 99,
+      "normalised_duplicates_removed": 27,
+      "conflicting_duplicates_quarantined": 0,
+      "raw_rows": 42270,
+      "final_rows": 41742
+    }
+  },
+  "standardisation_fixes": {
+    "clinics_text_trimmed_or_recased": 3,
+    "doctor_specialty_standardised": 9,
+    "doctor_name_whitespace_trimmed": 3,
+    "doctor_consult_fee_text_parsed": 2,
+    "patient_dates_ddmmyyyy_parsed": 9767,
+    "patient_insurance_standardised": 3245,
+    "patient_gender_standardised": 3332,
+    "appointment_dates_ddmmyyyy_parsed": 32656,
+    "appointment_slot_time_12h_converted": 2707,
+    "appointment_status_standardised": 10534,
+    "appointment_channel_standardised": 4544,
+    "appointment_type_whitespace_trimmed": 2255,
+    "appointment_doctor_id_repaired": 273,
+    "appointment_sms_flag_encodings_unified": 43528,
+    "billing_payment_status_standardised": 4897
+  },
+  "imputations": {
+    "patient_gender_missing_set_unknown": 24,
+    "sms_reminder_rule_imputed_not_sent": 1153,
+    "sms_reminder_left_unknown": 2087,
+    "booking_channel_missing_set_unknown": 2702,
+    "patient_distance_imputed_home_clinic_median": 1284
+  },
+  "quarantine_reason_counts": {
+    "appointments:booking_after_appointment": 217,
+    "billing:parent_appointment_quarantined": 178,
+    "billing:non_positive_billed_amount": 194,
+    "billing:amounts_exceed_billed": 194,
+    "billing:orphan_bill_unknown_appointment": 30
+  },
+  "load_verification": {
+    "sqlite_integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "row_count_mismatches_df_vs_db": 0,
+    "db_row_counts": {
+      "dim_date": 696,
+      "dim_clinics": 4,
+      "dim_doctors": 26,
+      "dim_patients": 16000,
+      "fact_appointments": 54235,
+      "fact_billing": 41742,
+      "fact_provider_capacity": 5632
+    }
+  },
+  "post_load_headline": {
+    "historical_appointments": 53014,
+    "scheduled_future_appointments": 1221,
+    "no_show_rate_all_scheduled": 0.1719,
+    "same_day_cancel_rate": 0.0328,
+    "lost_revenue_total": 1944770.0,
+    "billing_flag_counts": {
+      "Billed": 38507,
+      "No-Show Fee Not Billed": 5876,
+      "Not Billable": 4725,
+      "No-Show Fee Billed": 3235,
+      "Not Yet Billable": 1221,
+      "Unbilled": 477,
+      "Billing Error (Quarantined)": 194
+    }
+  },
+  "manifest_reconciliation": {
+    "patient_rows_duplicated": {
+      "injected": 80,
+      "detected": 80,
+      "match": true
+    },
+    "patient_distance_nulls": {
+      "injected": 1284,
+      "detected": 1284,
+      "match": true
+    },
+    "appointment_rows_duplicated": {
+      "injected": 1361,
+      "detected": 1361,
+      "match": true
+    },
+    "appointment_booking_after_appt_anomalies": {
+      "injected": 217,
+      "detected": 217,
+      "match": true
+    },
+    "appointment_slot_time_12h_format": {
+      "injected": 2707,
+      "detected": 2707,
+      "match": true
+    },
+    "appointment_doctor_id_malformed": {
+      "injected": 273,
+      "detected": 273,
+      "match": true
+    },
+    "billing_rows_duplicated": {
+      "injected": 126,
+      "detected": 126,
+      "match": true
+    },
+    "billing_orphan_rows": {
+      "injected": 30,
+      "detected": 30,
+      "match": true
+    },
+    "billing_nonpositive_amount_on_completed": {
+      "injected": 194,
+      "detected": 194,
+      "match": true
+    }
+  }
+}

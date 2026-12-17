@@ -1,0 +1,27 @@
+doctor_id,doctor_name,specialty,clinic_id,hourly_cost,consult_fee,daily_slot_capacity,working_days
+D001,Dr. Danielle Johnson,general practice,C01,97.83,150.0,14,Mon|Wed|Thu|Fri
+D002,Dr. Joshua Walker,General Practice,C01,108.51,125.0,14,Tue|Wed|Thu|Fri
+D003,Dr. Jill Rhodes,Pediatrics  ,C01,113.3,130.0,14,Mon|Thu|Fri
+D004,Dr. Patricia Miller,Dermatology,C01,152.55,230.0,12,Mon|Thu
+D005,Dr. Robert Johnson ,obstetrics & gynecology  ,C01,174.18,260.0,10,Tue|Thu
+D006,Dr. Jeffery Wagner,Obstetrics & Gynecology,C01,191.14,210.0,10,Wed|Thu
+D007,Dr. Anthony Gonzalez,Orthopedics,C01,196.17,$280.00,10,Tue|Wed
+D008,Dr. Debra Gardner,orthopedics,C01,228.7,260.0,10,Mon|Fri
+D009,Dr. Jeffrey Lawrence,Cardiology  ,C01,229.47,290.0,8,Tue|Thu
+D010,Dr. Lisa Smith,Cardiology,C01,231.35,335.0,8,Tue|Thu
+D011,Dr. Linda Wolfe,General Practice	,C02,119.97,140.0,14,Mon|Tue|Wed|Fri
+D012,Dr. Matthew Moore,General Practice,C02,99.19,120.0,14,Mon|Tue|Wed|Fri
+D013,Dr. Susan Rogers ,Pediatrics,C02,121.15,150.0,14,Mon|Wed|Thu
+D014,Dr. Christopher Davis	,Dermatology,C02,172.75,190.0,12,Wed|Fri
+D015,Dr. Melanie Munoz,Obstetrics & Gynecology  ,C02,178.84,235.0,10,Mon|Fri
+D016,Dr. Lindsay Blair,Orthopedics,C02,215.39,275.0,10,Mon|Wed
+D017,Dr. Amanda Dudley,Cardiology,C02,221.54,315.0,8,Mon|Wed
+D018,Dr. Nicholas Arnold,general practice,C03,102.02,110.0,14,Mon|Tue|Wed|Thu
+D019,Dr. Maria Montgomery,Pediatrics,C03,116.71,150.0,14,Tue|Wed|Fri
+D020,Dr. Michelle Ray,Dermatology,C03,166.26,230.0,12,Wed|Fri
+D021,Dr. Janet Williams,Obstetrics & Gynecology,C03,163.6,245.0,10,Mon|Tue
+D022,Dr. Jeremy Roberts,Orthopedics,C03,196.45,270.0,10,Mon|Thu
+D023,Dr. Christopher Hall,Cardiology ,C03,242.31,$310.00,8,Mon|Thu
+D024,Dr. Craig Ramirez,General Practice,C04,97.63,115.0,14,Mon|Tue|Thu|Fri
+D025,Dr. Cynthia Diaz,Pediatrics,C04,107.98,160.0,14,Tue|Thu|Fri
+D026,Dr. Mitchell Clark,Dermatology,C04,178.68,205.0,12,Tue|Wed
