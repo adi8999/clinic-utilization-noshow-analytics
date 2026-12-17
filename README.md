@@ -1,5 +1,7 @@
 # Clinic Utilization, Patient No-Show & Revenue Leakage Analytics
 
+**Live Interactive 2-Page BI Dashboard:** [https://adi8999.github.io/clinic-utilization-noshow-analytics/dashboard.html](https://adi8999.github.io/clinic-utilization-noshow-analytics/dashboard.html) *(source: [`dashboard.html`](dashboard.html))*
+
 End-to-end Healthcare Operations & Revenue-Cycle Analytics platform simulating an Austin-metro multi-specialty medical group (**4 clinics, 26 physicians, 6 specialties, 54,235 validated appointments** across an 18-month historical window plus a 31-day forward-booked schedule).
 
 Built as a production-grade analytics engineering & decision-science portfolio repository: **messy multi-table source extracts → automated Python ETL & data-quality quarantine → relational SQLite/PostgreSQL Star Schema → ANSI SQL window-function semantic layer → statistical validation, leakage-free no-show risk scoring & Tableau/Power BI exports**.
@@ -212,6 +214,7 @@ clinic-utilization-noshow-analytics/
 │   └── eda_and_validation.ipynb    # Executed audit, SQL reconciliation & calibration checks
 ├── docs/
 │   └── data_dictionary.md          # Business definitions, exact formulas & table/column catalog
+├── dashboard.html                  # Interactive 2-Page Executive & Operational BI Dashboard
 ├── requirements.txt
 └── README.md
 ```
