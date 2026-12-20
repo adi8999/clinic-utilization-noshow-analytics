@@ -1,6 +1,7 @@
 # Clinic Utilization, Patient No-Show & Revenue Leakage Analytics
 
-**Live Interactive 2-Page BI Dashboard:** [https://adi8999.github.io/clinic-utilization-noshow-analytics/dashboard.html](https://adi8999.github.io/clinic-utilization-noshow-analytics/dashboard.html) *(source: [`dashboard.html`](dashboard.html))*
+**Live Interactive BI Data App:** [https://adi8999.github.io/clinic-utilization-noshow-analytics/dashboard.html](https://adi8999.github.io/clinic-utilization-noshow-analytics/dashboard.html) *(source: [`dashboard.html`](dashboard.html))*  
+**Live Tableau Public 2-Page Workbook:** [https://public.tableau.com/app/profile/aditya.shukla2781/viz/ClinicUtilizationNo-ShowRevenueLeakageAnalytics/ExecutiveOverview](https://public.tableau.com/app/profile/aditya.shukla2781/viz/ClinicUtilizationNo-ShowRevenueLeakageAnalytics/ExecutiveOverview)*
 
 End-to-end Healthcare Operations & Revenue-Cycle Analytics platform simulating an Austin-metro multi-specialty medical group (**4 clinics, 26 physicians, 6 specialties, 54,235 validated appointments** across an 18-month historical window plus a 31-day forward-booked schedule).
 
